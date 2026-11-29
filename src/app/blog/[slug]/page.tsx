@@ -80,7 +80,7 @@ export default async function BlogDetailPage({
         </Link>
 
         <div className="flex items-center gap-3 mb-5 flex-wrap">
-          <span className="text-xs font-medium text-primary bg-primary/10 px-2.5 py-1 rounded">
+          <span className="inline-flex items-center rounded-full border border-primary/15 bg-primary/[0.08] px-3 py-1 text-xs font-medium tracking-wide text-primary">
             {post.category}
           </span>
           <span className="text-xs text-on-surface-variant">{post.publishedAt}</span>
@@ -89,13 +89,15 @@ export default async function BlogDetailPage({
         </div>
 
         <h1
-          className="font-serif text-on-surface leading-[1.2] mb-5"
-          style={{ fontSize: 'clamp(1.85rem, 4vw, 2.85rem)' }}
+          className="font-serif text-balance font-semibold tracking-[-0.025em] text-on-surface leading-[1.22] mb-5"
+          style={{ fontSize: 'clamp(1.9rem, 4vw, 3rem)' }}
         >
           {post.title}
         </h1>
 
-        <p className="text-base text-on-surface-variant leading-relaxed">{post.summary}</p>
+        <p className="max-w-2xl text-[17px] text-on-surface-variant leading-8">
+          {post.summary}
+        </p>
       </section>
 
       {/* 封面图 */}

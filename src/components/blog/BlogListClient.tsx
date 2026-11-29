@@ -6,7 +6,7 @@ import Image from 'next/image';
 import { BookOpen, Search, ArrowRight, X } from 'lucide-react';
 import { BlogPost } from '@/types/content';
 
-const CATEGORIES = ['全部', '工具推荐', '教程指南', '实战案例', 'AI 趋势'] as const;
+const CATEGORIES = ['全部', '方法手记', '真实折腾'] as const;
 
 export default function BlogListClient({ posts }: { posts: BlogPost[] }) {
   const [selectedCategory, setSelectedCategory] = useState<string>('全部');

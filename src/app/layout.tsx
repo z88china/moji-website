@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Lora, Noto_Serif_SC } from 'next/font/google';
+import { Lora, Noto_Sans_SC, Noto_Serif_SC } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
@@ -16,6 +16,13 @@ const notoSerifSC = Noto_Serif_SC({
   subsets: ['latin'],
   weight: ['400', '600', '700'],
   variable: '--font-noto-serif',
+  display: 'swap',
+});
+
+const notoSansSC = Noto_Sans_SC({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-noto-sans',
   display: 'swap',
 });
 
@@ -41,7 +48,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="zh-CN" className={`${lora.variable} ${notoSerifSC.variable}`}>
+    <html
+      lang="zh-CN"
+      className={`${lora.variable} ${notoSerifSC.variable} ${notoSansSC.variable}`}
+    >
       <body className="bg-background text-on-surface font-sans min-h-screen flex flex-col antialiased">
         <Navbar />
         <main className="flex-1 w-full max-w-7xl mx-auto">

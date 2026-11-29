@@ -39,6 +39,12 @@ export default async function WorkDetailPage({
   const { slug } = await params;
   const work = WORK_ITEMS.find((w) => w.slug === slug);
   if (!work) notFound();
+  const previews = [
+    ...(work.previewImage
+      ? [{ image: work.previewImage, caption: work.previewCaption ?? work.title }]
+      : []),
+    ...(work.previews ?? []),
+  ];
 
   return (
     <div className="max-w-4xl mx-auto px-6 md:px-8">
@@ -60,15 +66,17 @@ export default async function WorkDetailPage({
             Case Study
           </span>
           <span className="text-xs text-on-surface-variant">·</span>
-          <span className="text-xs text-primary font-medium">{work.scenario}</span>
+          <span className="inline-flex items-center rounded-full border border-primary/15 bg-primary/[0.08] px-2.5 py-1 text-xs font-medium text-primary">
+            {work.scenario}
+          </span>
         </div>
         <h1
-          className="font-serif text-on-surface leading-[1.2]"
-          style={{ fontSize: 'clamp(2rem, 4vw, 3rem)' }}
+          className="font-serif text-balance font-semibold tracking-[-0.025em] text-on-surface leading-[1.2]"
+          style={{ fontSize: 'clamp(2rem, 4vw, 3.15rem)' }}
         >
           {work.title}
         </h1>
-        <p className="text-base text-on-surface-variant leading-relaxed mt-4">
+        <p className="mt-4 text-[17px] text-on-surface-variant leading-8">
           {work.summary}
         </p>
       </section>
@@ -92,7 +100,7 @@ export default async function WorkDetailPage({
         {/* 项目背景 */}
         <div className="mb-14">
           <h2 className="font-serif text-xl font-semibold text-on-surface mb-4">项目背景</h2>
-          <p className="text-base text-on-surface-variant leading-[1.9]">{work.background}</p>
+          <p className="text-[17px] text-on-surface/85 leading-[1.95]">{work.background}</p>
         </div>
 
         {/* 解决方案 */}
@@ -105,8 +113,10 @@ export default async function WorkDetailPage({
                   {item.step}
                 </span>
                 <div>
-                  <h3 className="text-base font-semibold text-on-surface mb-1">{item.title}</h3>
-                  <p className="text-sm text-on-surface-variant leading-relaxed">
+                  <h3 className="font-serif text-lg font-semibold text-on-surface mb-1">
+                    {item.title}
+                  </h3>
+                  <p className="text-[15px] text-on-surface/75 leading-7">
                     {item.description}
                   </p>
                 </div>
@@ -116,24 +126,26 @@ export default async function WorkDetailPage({
         </div>
 
         {/* 效果展示 */}
-        {work.previewImage && (
+        {previews.length > 0 && (
           <div className="mb-14">
             <h2 className="font-serif text-xl font-semibold text-on-surface mb-6">效果展示</h2>
-            <div className="space-y-4">
-              <div className="aspect-[16/9] relative rounded-xl overflow-hidden bg-surface-container shadow-card">
-                <Image
-                  src={work.previewImage}
-                  alt={work.previewCaption || work.title}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 896px"
-                  className="object-cover"
-                />
-              </div>
-              {work.previewCaption && (
-                <p className="text-xs text-on-surface-variant text-center">
-                  {work.previewCaption}
-                </p>
-              )}
+            <div className="space-y-8">
+              {previews.map((preview, index) => (
+                <figure key={`${preview.image}-${index}`}>
+                  <div className="aspect-[16/9] relative rounded-xl overflow-hidden bg-surface-container shadow-card">
+                    <Image
+                      src={preview.image}
+                      alt={preview.caption}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 896px"
+                      className="object-contain"
+                    />
+                  </div>
+                  <figcaption className="text-xs text-on-surface-variant text-center mt-3">
+                    {preview.caption}
+                  </figcaption>
+                </figure>
+              ))}
             </div>
           </div>
         )}

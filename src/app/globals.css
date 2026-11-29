@@ -27,12 +27,26 @@
   --shadow-float:  0 10px 25px rgba(49,37,27,0.10);
   --shadow-dialog: 0 25px 50px rgba(49,37,27,0.12);
   /* === 字体 === */
-  --font-serif: var(--font-lora), var(--font-noto-serif), Georgia, serif;
-  --font-sans: system-ui, -apple-system, "Noto Sans SC", sans-serif;
+  --font-serif: var(--font-lora), var(--font-noto-serif), "Source Han Serif SC", Georgia, serif;
+  --font-sans: var(--font-noto-sans), "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --font-code: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
 
 html {
   scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(201, 111, 61, 0.2);
+  color: var(--color-on-surface);
 }
 
 /* 暖纸张颗粒微纹理 */
@@ -64,34 +78,63 @@ body::before {
 }
 
 /* Markdown 正文排版样式 */
+.article-prose {
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 0.25vw + 0.95rem, 1.075rem);
+  color: var(--color-on-surface);
+  letter-spacing: 0.012em;
+}
 .article-prose p {
-  margin-bottom: 1.5em;
-  line-height: 1.9;
+  margin-bottom: 1.45em;
+  line-height: 1.95;
 }
 .article-prose h2 {
   font-family: var(--font-serif);
-  font-size: 1.5rem;
+  font-size: clamp(1.55rem, 1.2vw + 1.25rem, 1.8rem);
   font-weight: 600;
-  margin: 2.5em 0 1em;
+  line-height: 1.35;
+  letter-spacing: -0.018em;
+  margin: 2.65em 0 1em;
   color: var(--color-on-surface);
   scroll-margin-top: 6rem;
 }
 .article-prose h3 {
   font-family: var(--font-serif);
-  font-size: 1.25rem;
+  font-size: clamp(1.22rem, 0.6vw + 1.1rem, 1.38rem);
   font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
   margin: 2em 0 0.75em;
   color: var(--color-on-surface);
   scroll-margin-top: 6rem;
 }
 .article-prose blockquote {
-  border-left: 2px solid var(--color-primary);
-  padding-left: 1.5rem;
-  margin: 2em 0;
-  font-style: italic;
+  border-left: 3px solid var(--color-primary);
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 1.3rem 1.6rem;
+  margin: 2.25em 0;
+  font-style: normal;
   font-family: var(--font-serif);
-  font-size: 1.125rem;
-  color: var(--color-on-surface-variant);
+  font-size: 1.16rem;
+  line-height: 1.8;
+  color: var(--color-on-surface);
+  background: rgba(201, 111, 61, 0.065);
+}
+.article-prose blockquote p:last-child {
+  margin-bottom: 0;
+}
+.article-prose strong {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+.article-prose a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-decoration-color: rgba(201, 111, 61, 0.35);
+  text-underline-offset: 0.2em;
+}
+.article-prose a:hover {
+  text-decoration-color: var(--color-primary);
 }
 .article-prose ul {
   list-style: disc;
@@ -115,6 +158,7 @@ body::before {
   margin: 1.75em 0;
   font-size: 0.875rem;
   line-height: 1.6;
+  font-family: var(--font-code);
 }
 .article-prose code:not(pre code) {
   background-color: var(--color-surface-container);
@@ -122,4 +166,12 @@ body::before {
   padding: 0.15rem 0.4rem;
   border-radius: 0.25rem;
   font-size: 0.875em;
+  font-family: var(--font-code);
+}
+.article-prose figure {
+  margin-inline: 0;
+}
+.article-prose figcaption {
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
 }

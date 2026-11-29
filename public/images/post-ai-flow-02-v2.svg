@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9F0"/>
+      <stop offset="0.5" stop-color="#FBF3E7"/>
+      <stop offset="1" stop-color="#F4E4D2"/>
+    </linearGradient>
+    <radialGradient id="light" cx="13%" cy="3%" r="82%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="0.52" stop-color="#FFF6E9" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FBF3E7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#31251B" flood-opacity="0.13"/>
+    </filter>
+    <filter id="smallShadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#31251B" flood-opacity="0.12"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="16" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.12"/>
+      </feComponentTransfer>
+    </filter>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" fill="#31251B" opacity="0.055"/>
+    </pattern>
+    <clipPath id="pageClip"><rect x="40" y="40" width="1520" height="820" rx="3"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#light)"/>
+  <rect x="36" y="36" width="1528" height="828" fill="url(#dotGrid)" opacity="0.72"/>
+  <g clip-path="url(#pageClip)">
+    <g fill="none" stroke="#31251B" opacity="0.12">
+      <rect x="38" y="38" width="1524" height="824" rx="2"/>
+      <path d="M64 78H1536"/>
+    </g>
+
+    <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+      <circle cx="68" cy="51" r="7" fill="#C96F3D"/>
+      <text x="88" y="58" font-size="17" font-weight="600" letter-spacing="2">FIELD NOTES / 方法手记</text>
+      <text x="1536" y="58" text-anchor="end" font-size="14" font-weight="600" letter-spacing="1.7" opacity="0.55">ILLUSTRATION 06</text>
+      <text x="64" y="116" font-size="16" font-weight="700" letter-spacing="3" fill="#C96F3D">MODULES / FIVE SMALL SKILLS</text>
+      <text x="62" y="166" font-family="Source Han Serif SC Heavy, Noto Serif CJK SC, SimSun, serif" font-size="49" font-weight="900" letter-spacing="-0.8">大技能，是小技能拼出来的</text>
+      <text x="64" y="202" font-size="20" font-weight="400" opacity="0.66">五个小模块串起来，就是一个能独立干活的批号查询助手</text>
+    </g>
+
+    
+    <g transform="rotate(-0.35 800 474)">
+    <rect x="78" y="224" width="1444" height="500" rx="8" fill="#E5B995" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <path d="M78 265H335L370 225H78Z" fill="#DFA17C"/>
+        <text x="112" y="256" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#31251B">BATCH LOOKUP / SKILL FOLDER</text>
+        <rect x="107" y="280" width="1386" height="408" rx="8" fill="#FBF3E7" opacity="0.9"/>
+        <path d="M107 280H1493" stroke="#31251B" stroke-opacity="0.15"/>
+        <text x="128" y="314" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#C96F3D">MODULE MAP</text>
+        <text x="1473" y="314" text-anchor="end" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="600" fill="#31251B" opacity="0.45">RUN ONCE · KEEP FOREVER</text>
+  </g>
+    <g transform="rotate(-0.3 798 366)">
+        <rect x="128" y="340" width="1322" height="52" rx="7" fill="#C96F3D" filter="url(#smallShadow)"/>
+        <circle cx="156" cy="366" r="14" fill="#FFF9F0" opacity="0.13"/>
+        <text x="156" y="371" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="11" font-weight="700" fill="#FFF9F0">01</text>
+        <text x="190" y="373" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="21" font-weight="900" fill="#FFF9F0">听懂</text>
+        <text x="304" y="372" font-family="Noto Sans SC, sans-serif" font-size="16" fill="#FFF9F0" opacity="0.66">批号归一化：去空格、统一大小写、识别手写与截图</text>
+        <path d="M1420 358L1428 366L1420 374" fill="none" stroke="#FFF9F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+      </g><g transform="rotate(0.35 804 430)">
+        <rect x="134" y="404" width="1322" height="52" rx="7" fill="#E5B995" filter="url(#smallShadow)"/>
+        <circle cx="162" cy="430" r="14" fill="#31251B" opacity="0.13"/>
+        <text x="162" y="435" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="11" font-weight="700" fill="#31251B">02</text>
+        <text x="196" y="437" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="21" font-weight="900" fill="#31251B">找到</text>
+        <text x="310" y="436" font-family="Noto Sans SC, sans-serif" font-size="16" fill="#31251B" opacity="0.66">定位《生产台账》文件与对应工作表</text>
+        <path d="M1426 422L1434 430L1426 438" fill="none" stroke="#31251B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+      </g><g transform="rotate(-0.3 798 494)">
+        <rect x="128" y="468" width="1322" height="52" rx="7" fill="#FFF9F0" filter="url(#smallShadow)"/>
+        <circle cx="156" cy="494" r="14" fill="#31251B" opacity="0.13"/>
+        <text x="156" y="499" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="11" font-weight="700" fill="#31251B">03</text>
+        <text x="190" y="501" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="21" font-weight="900" fill="#31251B">查准</text>
+        <text x="304" y="500" font-family="Noto Sans SC, sans-serif" font-size="16" fill="#31251B" opacity="0.66">精确匹配 → 近似匹配 → 标记可疑</text>
+        <path d="M1420 486L1428 494L1420 502" fill="none" stroke="#31251B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+      </g><g transform="rotate(0.35 804 558)">
+        <rect x="134" y="532" width="1322" height="52" rx="7" fill="#31251B" filter="url(#smallShadow)"/>
+        <circle cx="162" cy="558" r="14" fill="#FFF9F0" opacity="0.13"/>
+        <text x="162" y="563" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="11" font-weight="700" fill="#FFF9F0">04</text>
+        <text x="196" y="565" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="21" font-weight="900" fill="#FFF9F0">说清</text>
+        <text x="310" y="564" font-family="Noto Sans SC, sans-serif" font-size="16" fill="#FFF9F0" opacity="0.66">结果表 + 一句结论，把存疑和缺失点出来</text>
+        <path d="M1426 550L1434 558L1426 566" fill="none" stroke="#FFF9F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+      </g><g transform="rotate(-0.3 798 622)">
+        <rect x="128" y="596" width="1322" height="52" rx="7" fill="#DFA17C" filter="url(#smallShadow)"/>
+        <circle cx="156" cy="622" r="14" fill="#31251B" opacity="0.13"/>
+        <text x="156" y="627" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="11" font-weight="700" fill="#31251B">05</text>
+        <text x="190" y="629" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="21" font-weight="900" fill="#31251B">记住</text>
+        <text x="304" y="628" font-family="Noto Sans SC, sans-serif" font-size="16" fill="#31251B" opacity="0.66">跑顺就存成技能，下次一句话直接调用</text>
+        <path d="M1420 614L1428 622L1420 630" fill="none" stroke="#31251B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.58"/>
+      </g>
+    <path d="M848 323C916 344 962 320 986 366C1011 413 904 431 988 470C1062 504 1154 450 1240 486" fill="none" stroke="#C96F3D" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+    <g transform="rotate(0 800 771.5)">
+    <rect x="78" y="746" width="1444" height="51" rx="8" fill="#FFF9F0" stroke="none" stroke-width="0" filter="url(#smallShadow)"/>
+    <rect x="78" y="746" width="8" height="51" rx="4" fill="#C96F3D"/>
+        <text x="106" y="778" font-family="Noto Sans SC, sans-serif" font-size="16" font-weight="600" fill="#31251B">前两模块管「听懂、找到」，后三模块管「查准、说清、记住」。</text>
+  </g>
+  
+
+    <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+      <path d="M64 827H1536" stroke="#31251B" opacity="0.17"/>
+      <text x="64" y="857" font-size="15" font-weight="500" opacity="0.6">模块拆对了，出错能定位，好用能复用，进度也能一点点往前推。</text>
+      <text x="1536" y="857" text-anchor="end" font-size="12" font-weight="700" letter-spacing="1.8" fill="#C96F3D">PAPER STUDY · MODULES / FIVE SMALL SKILLS</text>
+    </g>
+  </g>
+  <rect width="1600" height="900" fill="url(#grain)" opacity="0.23"/>
+</svg>

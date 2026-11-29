@@ -4,7 +4,7 @@ export interface BlogPost {
   slug: string;
   summary: string;
   coverImage: string;
-  category: '工具推荐' | '教程指南' | '实战案例' | 'AI 趋势';
+  category: '方法手记' | '真实折腾';
   tags: string[];
   publishedAt: string;
   readTime: string;
@@ -28,4 +28,8 @@ export interface WorkItem {
   }[];
   previewImage?: string;
   previewCaption?: string;
+  previews?: {
+    image: string;
+    caption: string;
+  }[];
 }

@@ -167,7 +167,7 @@ export default function HomePage() {
                   </div>
                   <div className="flex-1 flex flex-col justify-center space-y-2">
                     <div className="flex items-center gap-2">
-                      <span className="text-xs font-medium text-success bg-success/10 px-2 py-0.5 rounded">
+                      <span className="text-xs font-medium text-primary bg-primary/10 px-2 py-0.5 rounded">
                         {post.category}
                       </span>
                       <span className="text-xs text-on-surface-variant">{post.publishedAt}</span>

@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="warm-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9EF"/>
+      <stop offset="0.48" stop-color="#FBF3E7"/>
+      <stop offset="1" stop-color="#F4E4D2"/>
+    </linearGradient>
+    <radialGradient id="sunlight" cx="17%" cy="5%" r="72%">
+      <stop offset="0" stop-color="#FFFDF7" stop-opacity="0.96"/>
+      <stop offset="0.6" stop-color="#FFF7EA" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FBF3E7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="printer-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D88758"/>
+      <stop offset="1" stop-color="#B95631"/>
+    </linearGradient>
+    <linearGradient id="printer-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF7"/>
+      <stop offset="1" stop-color="#F4E4D2"/>
+    </linearGradient>
+    <filter id="paper-shadow" x="-35%" y="-35%" width="170%" height="175%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#31251B" flood-opacity="0.14"/>
+    </filter>
+    <filter id="card-shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#31251B" flood-opacity="0.13"/>
+    </filter>
+    <filter id="object-shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#31251B" flood-opacity="0.18"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68" numOctaves="3" seed="39" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.13"/>
+      </feComponentTransfer>
+    </filter>
+    <pattern id="fine-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#31251B" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#warm-light)"/>
+  <rect width="1600" height="1000" fill="url(#sunlight)"/>
+  <rect width="1600" height="1000" fill="url(#fine-grid)" opacity="0.55"/>
+
+  <g fill="none" stroke="#31251B">
+    <rect x="38" y="38" width="1524" height="924" rx="2" opacity="0.11"/>
+    <path d="M80 106H1520" opacity="0.22"/>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+    <circle cx="84" cy="78" r="7" fill="#C96F3D"/>
+    <text x="106" y="86" font-size="18" font-weight="600" letter-spacing="2.2">FIELD NOTES / 个人工作与 AI</text>
+    <text x="1520" y="86" text-anchor="end" font-size="16" font-weight="500" letter-spacing="1.6" opacity="0.62">2026 · PROJECT</text>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif">
+    <text x="82" y="169" fill="#C96F3D" font-size="19" font-weight="700" letter-spacing="3.2">SELECTED WORK / 01</text>
+    <rect x="82" y="187" width="58" height="5" rx="2.5" fill="#C96F3D"/>
+  </g>
+
+  <g font-family="Source Han Serif SC Heavy, Noto Serif CJK SC, SimSun, serif" fill="#31251B">
+    <text x="76" y="304" font-size="88" font-weight="900" letter-spacing="-2">物料批号</text>
+    <text x="76" y="407" font-size="88" font-weight="900" letter-spacing="-2">打印助手</text>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+    <text x="82" y="480" font-size="29" font-weight="400" opacity="0.82">输入批号，自动查台账、算份数，</text>
+    <text x="82" y="525" font-size="29" font-weight="400" opacity="0.82">批量打印格式完整的物料标识卡。</text>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600">
+    <g transform="translate(82 588)">
+      <rect width="126" height="46" rx="23" fill="none" stroke="#31251B" stroke-opacity="0.3"/>
+      <text x="63" y="30" text-anchor="middle" fill="#31251B">Python</text>
+    </g>
+    <g transform="translate(220 588)">
+      <rect width="126" height="46" rx="23" fill="none" stroke="#31251B" stroke-opacity="0.3"/>
+      <text x="63" y="30" text-anchor="middle" fill="#31251B">COM 自动化</text>
+    </g>
+    <g transform="translate(358 588)">
+      <rect width="126" height="46" rx="23" fill="none" stroke="#31251B" stroke-opacity="0.3"/>
+      <text x="63" y="30" text-anchor="middle" fill="#31251B">批量打印</text>
+    </g>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+    <path d="M82 861H700" stroke="#31251B" stroke-opacity="0.22"/>
+    <text x="82" y="909" font-size="21" font-weight="500" opacity="0.65">台账解析 · 份数规则 · 保格式输出</text>
+    <text x="700" y="909" text-anchor="end" font-size="15" font-weight="600" letter-spacing="1.6" opacity="0.46">CASE STUDY</text>
+  </g>
+
+  <g opacity="0.97">
+    <circle cx="1199" cy="510" r="345" fill="#C96F3D" opacity="0.065"/>
+    <text x="1498" y="750" text-anchor="end" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="190" font-weight="900" fill="#C96F3D" opacity="0.065">Y097</text>
+
+    <g transform="translate(837 690) rotate(-8)" filter="url(#card-shadow)">
+      <rect width="436" height="125" rx="8" fill="#FFF9F0"/>
+      <rect x="22" y="22" width="12" height="81" rx="6" fill="#C96F3D"/>
+      <text x="54" y="45" font-family="Noto Sans SC, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#C96F3D">MATERIAL / BATCH</text>
+      <text x="54" y="82" font-family="Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#31251B">Y0972611001</text>
+      <path d="M54 101H198" stroke="#31251B" stroke-opacity="0.17"/>
+      <g fill="#31251B">
+        <rect x="300" y="26" width="2" height="74"/><rect x="306" y="26" width="5" height="74"/>
+        <rect x="316" y="26" width="3" height="74"/><rect x="323" y="26" width="8" height="74"/>
+        <rect x="336" y="26" width="2" height="74"/><rect x="342" y="26" width="5" height="74"/>
+        <rect x="352" y="26" width="3" height="74"/><rect x="359" y="26" width="7" height="74"/>
+        <rect x="371" y="26" width="2" height="74"/><rect x="378" y="26" width="4" height="74"/>
+        <rect x="387" y="26" width="8" height="74"/><rect x="400" y="26" width="2" height="74"/>
+      </g>
+    </g>
+
+    <g transform="translate(951 285) rotate(1.5)">
+      <path d="M78 181V80C78 57 56 40 29 40H12V0H478V181H78Z" fill="#31251B" opacity="0.12"/>
+      <rect x="0" y="0" width="478" height="344" rx="28" fill="url(#printer-top)" filter="url(#paper-shadow)"/>
+      <path d="M0 42C0 19 19 0 42 0H436C459 0 478 19 478 42V146H0Z" fill="url(#printer-body)"/>
+      <rect x="42" y="42" width="394" height="116" rx="12" fill="#31251B" opacity="0.15"/>
+      <rect x="61" y="61" width="356" height="82" rx="8" fill="#FBF3E7"/>
+      <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif">
+        <circle cx="92" cy="98" r="6" fill="#C96F3D"/>
+        <text x="111" y="105" font-size="19" font-weight="700" fill="#31251B" letter-spacing="1.2">MATERIAL LABEL</text>
+        <text x="383" y="104" text-anchor="end" font-size="13" font-weight="600" fill="#31251B" opacity="0.45">READY</text>
+      </g>
+      <path d="M0 146H478V286C478 318 452 344 420 344H58C26 344 0 318 0 286Z" fill="url(#printer-body)"/>
+      <rect x="34" y="176" width="410" height="77" rx="8" fill="#31251B"/>
+      <rect x="45" y="187" width="388" height="55" rx="4" fill="#1F1914"/>
+      <rect x="88" y="253" width="302" height="18" rx="9" fill="#FBF3E7"/>
+      <circle cx="409" cy="303" r="10" fill="#FFF9F0" opacity="0.86"/>
+      <circle cx="375" cy="303" r="10" fill="#FBF3E7" opacity="0.5"/>
+      <path d="M145 303H292" stroke="#FFF9F0" stroke-opacity="0.38" stroke-width="4" stroke-linecap="round"/>
+      <g transform="translate(57 290)" font-family="Noto Sans SC, sans-serif">
+        <circle cx="10" cy="10" r="10" fill="#31251B" opacity="0.13"/>
+        <path d="M5 11L9 15L16 6" fill="none" stroke="#FBF3E7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <g transform="translate(1211 563) rotate(-3.5)" filter="url(#object-shadow)">
+      <path d="M0 0H251V58L244 68H0Z" fill="#C96F3D" opacity="0.26"/>
+      <rect y="13" width="251" height="70" rx="5" fill="#FFF9F0"/>
+      <path d="M15 31H72M15 45H112M15 59H86" stroke="#31251B" stroke-opacity="0.26" stroke-width="3" stroke-linecap="round"/>
+      <path d="M148 38H221" stroke="#C96F3D" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <g transform="translate(1347 335) rotate(8)" filter="url(#card-shadow)">
+      <rect width="116" height="116" rx="12" fill="#F4E4D2"/>
+      <rect x="17" y="29" width="68" height="48" rx="3" fill="#FFF9F0"/>
+      <path d="M30 43H70M30 54H58" stroke="#31251B" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round"/>
+      <text x="58" y="97" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="11" font-weight="700" fill="#31251B" opacity="0.45">AUTO</text>
+    </g>
+
+    <g transform="translate(874 204) rotate(-13)" filter="url(#object-shadow)">
+      <path d="M0 22C0 10 10 0 22 0H103C115 0 125 10 125 22V97H0Z" fill="#C96F3D" opacity="0.22"/>
+      <path d="M20 18H104M20 34H94M20 50H84" stroke="#31251B" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <rect width="1600" height="1000" fill="url(#grain)" opacity="0.21"/>
+</svg>

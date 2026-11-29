@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="warm-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9EF"/>
+      <stop offset="0.48" stop-color="#FBF3E7"/>
+      <stop offset="1" stop-color="#F4E4D2"/>
+    </linearGradient>
+    <radialGradient id="sunlight" cx="17%" cy="5%" r="72%">
+      <stop offset="0" stop-color="#FFFDF7" stop-opacity="0.96"/>
+      <stop offset="0.6" stop-color="#FFF7EA" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FBF3E7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paper-shadow" x="-35%" y="-35%" width="170%" height="175%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#31251B" flood-opacity="0.14"/>
+    </filter>
+    <filter id="card-shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#31251B" flood-opacity="0.13"/>
+    </filter>
+    <filter id="object-shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#31251B" flood-opacity="0.16"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68" numOctaves="3" seed="29" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.13"/>
+      </feComponentTransfer>
+    </filter>
+    <pattern id="fine-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#31251B" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="booklet-clip">
+      <rect x="940" y="225" width="490" height="535" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#warm-light)"/>
+  <rect width="1600" height="1000" fill="url(#sunlight)"/>
+  <rect width="1600" height="1000" fill="url(#fine-grid)" opacity="0.55"/>
+
+  <g fill="none" stroke="#31251B">
+    <rect x="38" y="38" width="1524" height="924" rx="2" opacity="0.11"/>
+    <path d="M80 106H1520" opacity="0.22"/>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+    <circle cx="84" cy="78" r="7" fill="#C96F3D"/>
+    <text x="106" y="86" font-size="18" font-weight="600" letter-spacing="2.2">FIELD NOTES / 个人工作与 AI</text>
+    <text x="1520" y="86" text-anchor="end" font-size="16" font-weight="500" letter-spacing="1.6" opacity="0.62">2026 · NO. 02</text>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif">
+    <text x="82" y="169" fill="#C96F3D" font-size="19" font-weight="700" letter-spacing="3.2">02 / PROCESS &amp; SKILL</text>
+    <rect x="82" y="187" width="58" height="5" rx="2.5" fill="#C96F3D"/>
+  </g>
+
+  <g font-family="Source Han Serif SC Heavy, Noto Serif CJK SC, SimSun, serif" fill="#31251B">
+    <text x="76" y="295" font-size="84" font-weight="900" letter-spacing="-1.5">把业务做成流程，</text>
+    <text x="76" y="395" font-size="84" font-weight="900" letter-spacing="-1.5">把对话沉淀成技能</text>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+    <text x="82" y="466" font-size="29" font-weight="400" opacity="0.82">同一件活儿，第二次做的时候，</text>
+    <text x="82" y="511" font-size="29" font-weight="400" opacity="0.82">不该再从零解释一遍。</text>
+  </g>
+
+  <text x="82" y="595" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="39" font-weight="900" fill="#C96F3D">输入源 · 判断标准 · 交付形态</text>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600">
+    <g transform="translate(82 625)">
+      <rect width="126" height="46" rx="23" fill="none" stroke="#31251B" stroke-opacity="0.3"/>
+      <text x="63" y="30" text-anchor="middle" fill="#31251B">三问定流程</text>
+    </g>
+    <g transform="translate(220 625)">
+      <rect width="126" height="46" rx="23" fill="none" stroke="#31251B" stroke-opacity="0.3"/>
+      <text x="63" y="30" text-anchor="middle" fill="#31251B">拆成小模块</text>
+    </g>
+    <g transform="translate(358 625)">
+      <rect width="126" height="46" rx="23" fill="none" stroke="#31251B" stroke-opacity="0.3"/>
+      <text x="63" y="30" text-anchor="middle" fill="#31251B">沉淀再复用</text>
+    </g>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+    <path d="M82 861H700" stroke="#31251B" stroke-opacity="0.22"/>
+    <text x="82" y="909" font-size="21" font-weight="500" opacity="0.65">跑顺一次，就把它变成随时能调用的资产。</text>
+    <text x="700" y="909" text-anchor="end" font-size="15" font-weight="600" letter-spacing="1.6" opacity="0.46">ESSAY · 08 MIN</text>
+  </g>
+
+  <g opacity="0.95">
+    <circle cx="1193" cy="502" r="338" fill="#C96F3D" opacity="0.065"/>
+    <text x="1498" y="735" text-anchor="end" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="190" font-weight="900" fill="#C96F3D" opacity="0.07">05</text>
+
+    <g transform="rotate(-3 1190 500)">
+      <rect x="910" y="187" width="552" height="623" rx="13" fill="#E9C5A9" filter="url(#paper-shadow)"/>
+      <rect x="924" y="201" width="522" height="593" rx="8" fill="#F7E7D6" opacity="0.64"/>
+    </g>
+
+    <g transform="rotate(1.4 1200 490)">
+      <rect x="940" y="225" width="490" height="535" rx="10" fill="#FFF9F0" filter="url(#paper-shadow)"/>
+      <g clip-path="url(#booklet-clip)">
+        <rect x="940" y="225" width="490" height="535" fill="url(#grain)" opacity="0.2"/>
+        <rect x="940" y="225" width="28" height="535" fill="#C96F3D" opacity="0.16"/>
+        <path d="M968 225V760" stroke="#31251B" stroke-opacity="0.09"/>
+        <path d="M940 282H1430" stroke="#31251B" stroke-opacity="0.12"/>
+      </g>
+
+      <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+        <text x="987" y="258" font-size="14" font-weight="700" letter-spacing="2.3" fill="#C96F3D">PROCESS BOOKLET / 02</text>
+        <text x="1397" y="258" text-anchor="end" font-size="13" font-weight="600" opacity="0.45">FIVE STEPS</text>
+        <text x="987" y="316" font-size="24" font-weight="700">一个对话，一件事</text>
+        <text x="1397" y="316" text-anchor="end" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="38" font-weight="900" fill="#C96F3D">05</text>
+      </g>
+
+      <path d="M1016 379C1188 345 1192 420 1145 459C1108 490 1046 473 1088 516C1123 551 1214 522 1308 550" fill="none" stroke="#C96F3D" stroke-width="3" stroke-linecap="round" opacity="0.78"/>
+
+      <g transform="translate(980 352) rotate(-2)" filter="url(#card-shadow)">
+        <rect width="375" height="57" rx="7" fill="#C96F3D"/>
+        <circle cx="30" cy="28.5" r="13" fill="#FFF9F0" opacity="0.22"/>
+        <text x="25" y="34" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#FFF9F0">1</text>
+        <text x="61" y="35" font-family="Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#FFF9F0">听懂</text>
+        <text x="144" y="34" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#FFF9F0" opacity="0.78">识别输入，统一口径</text>
+        <path d="M339 26L347 33 339 40" fill="none" stroke="#FFF9F0" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <g transform="translate(1018 425) rotate(1)" filter="url(#card-shadow)">
+        <rect width="375" height="57" rx="7" fill="#E3B08B"/>
+        <circle cx="30" cy="28.5" r="13" fill="#31251B" opacity="0.08"/>
+        <text x="25" y="34" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#31251B">2</text>
+        <text x="61" y="35" font-family="Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#31251B">找到</text>
+        <text x="144" y="34" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#31251B" opacity="0.64">定位文件与工作表</text>
+        <path d="M339 26L347 33 339 40" fill="none" stroke="#31251B" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <g transform="translate(998 498) rotate(-0.7)" filter="url(#card-shadow)">
+        <rect width="375" height="57" rx="7" fill="#F2DECB"/>
+        <circle cx="30" cy="28.5" r="13" fill="#C96F3D" opacity="0.16"/>
+        <text x="25" y="34" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#C96F3D">3</text>
+        <text x="61" y="35" font-family="Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#31251B">查准</text>
+        <text x="144" y="34" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#31251B" opacity="0.64">匹配、校验、标记存疑</text>
+        <path d="M339 26L347 33 339 40" fill="none" stroke="#31251B" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <g transform="translate(1034 571) rotate(1.2)" filter="url(#card-shadow)">
+        <rect width="375" height="57" rx="7" fill="#31251B"/>
+        <circle cx="30" cy="28.5" r="13" fill="#FFF9F0" opacity="0.12"/>
+        <text x="25" y="34" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#FFF9F0">4</text>
+        <text x="61" y="35" font-family="Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#FFF9F0">说清</text>
+        <text x="144" y="34" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#FFF9F0" opacity="0.64">结论、依据、交付物</text>
+        <path d="M339 26L347 33 339 40" fill="none" stroke="#FFF9F0" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <g transform="translate(1009 644) rotate(-0.5)" filter="url(#card-shadow)">
+        <rect width="375" height="57" rx="7" fill="#D68B5E"/>
+        <circle cx="30" cy="28.5" r="13" fill="#31251B" opacity="0.08"/>
+        <text x="25" y="34" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#31251B">5</text>
+        <text x="61" y="35" font-family="Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#31251B">记住</text>
+        <text x="144" y="34" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#31251B" opacity="0.64">存成技能，下次直接调用</text>
+        <path d="M339 26L347 33 339 40" fill="none" stroke="#31251B" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <g transform="translate(987 725)" font-family="Noto Sans SC, Microsoft YaHei, sans-serif">
+        <path d="M0 0H150" stroke="#C96F3D" stroke-width="3"/>
+        <text x="167" y="7" font-size="15" font-weight="600" fill="#31251B" opacity="0.62">大技能，是小技能拼出来的。</text>
+      </g>
+    </g>
+
+    <g transform="translate(911 198) rotate(-19)" filter="url(#object-shadow)">
+      <rect width="17" height="102" rx="8.5" fill="#C96F3D"/>
+      <circle cx="8.5" cy="102" r="12.5" fill="none" stroke="#C96F3D" stroke-width="6"/>
+    </g>
+
+    <g transform="translate(1386 703) rotate(-5)" filter="url(#card-shadow)">
+      <circle cx="45" cy="45" r="45" fill="#C96F3D" opacity="0.2"/>
+      <circle cx="45" cy="45" r="35" fill="none" stroke="#C96F3D" stroke-width="2" stroke-dasharray="4 5"/>
+      <path d="M30 45L41 56L62 33" fill="none" stroke="#C96F3D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <rect width="1600" height="1000" fill="url(#grain)" opacity="0.21"/>
+</svg>

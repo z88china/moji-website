@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9F0"/>
+      <stop offset="0.5" stop-color="#FBF3E7"/>
+      <stop offset="1" stop-color="#F4E4D2"/>
+    </linearGradient>
+    <radialGradient id="light" cx="13%" cy="3%" r="82%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="0.52" stop-color="#FFF6E9" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FBF3E7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#31251B" flood-opacity="0.13"/>
+    </filter>
+    <filter id="smallShadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#31251B" flood-opacity="0.12"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="17" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.12"/>
+      </feComponentTransfer>
+    </filter>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" fill="#31251B" opacity="0.055"/>
+    </pattern>
+    <clipPath id="pageClip"><rect x="40" y="40" width="1520" height="820" rx="3"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#light)"/>
+  <rect x="36" y="36" width="1528" height="828" fill="url(#dotGrid)" opacity="0.72"/>
+  <g clip-path="url(#pageClip)">
+    <g fill="none" stroke="#31251B" opacity="0.12">
+      <rect x="38" y="38" width="1524" height="824" rx="2"/>
+      <path d="M64 78H1536"/>
+    </g>
+
+    <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+      <circle cx="68" cy="51" r="7" fill="#C96F3D"/>
+      <text x="88" y="58" font-size="17" font-weight="600" letter-spacing="2">FIELD NOTES / 方法手记</text>
+      <text x="1536" y="58" text-anchor="end" font-size="14" font-weight="600" letter-spacing="1.7" opacity="0.55">ILLUSTRATION 07</text>
+      <text x="64" y="116" font-size="16" font-weight="700" letter-spacing="3" fill="#C96F3D">CONVERSATION / REUSABLE ASSET</text>
+      <text x="62" y="166" font-family="Source Han Serif SC Heavy, Noto Serif CJK SC, SimSun, serif" font-size="49" font-weight="900" letter-spacing="-0.8">一个对话 = 一个输出端 = 一个技能</text>
+      <text x="64" y="202" font-size="20" font-weight="400" opacity="0.66">对话不是聊天记录，而是你可以反复调用的工具</text>
+    </g>
+
+    
+    <g transform="rotate(-0.9 292 399)">
+    <rect x="68" y="236" width="448" height="326" rx="8" fill="#F2DECB" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="68" y="236" width="448" height="72" rx="8" fill="#DFA17C" opacity="0.25"/>
+        <text x="96" y="268" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#C96F3D">01 / RENAME</text>
+        <rect x="104" y="338" width="360" height="82" rx="8" fill="#FFF9F0" filter="url(#smallShadow)"/>
+        <text x="126" y="369" font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="600" fill="#31251B" opacity="0.46">CONVERSATION TITLE</text>
+        <text x="126" y="402" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="28" font-weight="900" fill="#31251B">批号查询</text>
+        <path d="M420 371L428 379L420 387" fill="none" stroke="#C96F3D" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="96" y="467" fill="#31251B" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" opacity="0.68">
+    <tspan x="96" dy="0">把「新对话」改成具体任务名。</tspan><tspan x="96" dy="31">三天后回来，一眼就能找到。</tspan>
+  </text>
+  </g>
+    <g transform="rotate(0.7 800 387)">
+    <rect x="576" y="224" width="448" height="326" rx="8" fill="#FFF9F0" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="576" y="224" width="448" height="72" rx="8" fill="#F2DECB" opacity="0.7"/>
+        <text x="604" y="256" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#C96F3D">02 / GROUP</text>
+        <g transform="translate(626 328)">
+          <path d="M0 24H52L66 38H183V108H0Z" fill="#E5B995" stroke="#C96F3D" stroke-width="2"/>
+          <rect x="20" y="53" width="149" height="72" rx="5" fill="#FFF9F0"/>
+          <text x="39" y="80" font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="600" fill="#31251B" opacity="0.46">QUERY</text>
+          <path d="M39 92H142" stroke="#C96F3D" stroke-width="2"/>
+        </g>
+        <text x="604" y="467" fill="#31251B" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" opacity="0.68">
+    <tspan x="604" dy="0">查询类、写作类、数据类分别归档。</tspan><tspan x="604" dy="31">同类活儿，优先从旧资产里改。</tspan>
+  </text>
+  </g>
+    <g transform="rotate(-0.6 1308 399)">
+    <rect x="1084" y="236" width="448" height="326" rx="8" fill="#31251B" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="1084" y="236" width="448" height="72" rx="8" fill="#FFF9F0" opacity="0.08"/>
+        <text x="1112" y="268" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#DFA17C">03 / KEEP</text>
+        <circle cx="1252" cy="390" r="58" fill="#C96F3D"/>
+        <path d="M1230 390L1246 406L1276 371" fill="none" stroke="#FFF9F0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M1330 357H1467M1330 390H1441M1330 423H1390" stroke="#FFF9F0" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+        <text x="1112" y="467" fill="#FFF9F0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" opacity="0.72">
+    <tspan x="1112" dy="0">跑顺一次，直接存成技能。</tspan><tspan x="1112" dy="31">下次只说一句话，就能复用。</tspan>
+  </text>
+  </g>
+    <path d="M292 574V605H768M800 574V605H1308M768 605H1308" fill="none" stroke="#C96F3D" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M756 594L770 605L756 616M1296 594L1310 605L1296 616" fill="none" stroke="#C96F3D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="rotate(0 800 692)">
+    <rect x="438" y="618" width="724" height="148" rx="8" fill="#E5B995" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="438" y="618" width="724" height="148" rx="8" fill="#E5B995" stroke="#31251B" stroke-opacity="0.11"/>
+        <path d="M470 648H1128" stroke="#C96F3D" stroke-width="3"/>
+        <text x="470" y="687" font-family="Noto Sans SC, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#C96F3D">SINGLE RESPONSIBILITY</text>
+        <text x="470" y="724" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="28" font-weight="900" fill="#31251B">一个对话只跑一件事，别混用。</text>
+        <text x="1146" y="700" text-anchor="end" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="56" font-weight="900" fill="#C96F3D" opacity="0.18">1 : 1</text>
+  </g>
+  
+
+    <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+      <path d="M64 827H1536" stroke="#31251B" opacity="0.17"/>
+      <text x="64" y="857" font-size="15" font-weight="500" opacity="0.6">改名、分组、沉淀——三个小动作，慢慢把经验变成资产。</text>
+      <text x="1536" y="857" text-anchor="end" font-size="12" font-weight="700" letter-spacing="1.8" fill="#C96F3D">PAPER STUDY · CONVERSATION / REUSABLE ASSET</text>
+    </g>
+  </g>
+  <rect width="1600" height="900" fill="url(#grain)" opacity="0.23"/>
+</svg>

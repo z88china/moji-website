@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9F0"/>
+      <stop offset="0.5" stop-color="#FBF3E7"/>
+      <stop offset="1" stop-color="#F4E4D2"/>
+    </linearGradient>
+    <radialGradient id="light" cx="13%" cy="3%" r="82%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="0.52" stop-color="#FFF6E9" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FBF3E7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#31251B" flood-opacity="0.13"/>
+    </filter>
+    <filter id="smallShadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#31251B" flood-opacity="0.12"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="14" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.12"/>
+      </feComponentTransfer>
+    </filter>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" fill="#31251B" opacity="0.055"/>
+    </pattern>
+    <clipPath id="pageClip"><rect x="40" y="40" width="1520" height="820" rx="3"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#light)"/>
+  <rect x="36" y="36" width="1528" height="828" fill="url(#dotGrid)" opacity="0.72"/>
+  <g clip-path="url(#pageClip)">
+    <g fill="none" stroke="#31251B" opacity="0.12">
+      <rect x="38" y="38" width="1524" height="824" rx="2"/>
+      <path d="M64 78H1536"/>
+    </g>
+
+    <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+      <circle cx="68" cy="51" r="7" fill="#C96F3D"/>
+      <text x="88" y="58" font-size="17" font-weight="600" letter-spacing="2">FIELD NOTES / 方法手记</text>
+      <text x="1536" y="58" text-anchor="end" font-size="14" font-weight="600" letter-spacing="1.7" opacity="0.55">ILLUSTRATION 04</text>
+      <text x="64" y="116" font-size="16" font-weight="700" letter-spacing="3" fill="#C96F3D">TACTICS / THREE SMALL MOVES</text>
+      <text x="62" y="166" font-family="Source Han Serif SC Heavy, Noto Serif CJK SC, SimSun, serif" font-size="49" font-weight="900" letter-spacing="-0.8">三个提要求的小套路</text>
+      <text x="64" y="202" font-size="20" font-weight="400" opacity="0.66">给样板、划边界、留退路——都是几句话的事，效果立竿见影</text>
+    </g>
+
+    
+    <g transform="rotate(-0.9 292 455)">
+    <rect x="68" y="250" width="448" height="410" rx="8" fill="#F2DECB" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="68" y="250" width="448" height="76" rx="8" fill="#DFA17C" opacity="0.25"/>
+        <text x="96" y="283" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#C96F3D">01 / SHOW</text>
+        <g transform="translate(108 337) rotate(-4)">
+          <rect x="27" y="22" width="126" height="92" rx="5" fill="#E5B995" stroke="#31251B" stroke-opacity="0.16"/>
+          <rect x="14" y="11" width="126" height="92" rx="5" fill="#FFF9F0" stroke="#31251B" stroke-opacity="0.16"/>
+          <rect x="0" y="0" width="126" height="92" rx="5" fill="#FFF9F0" stroke="#C96F3D" stroke-width="2"/>
+          <path d="M22 25H102M22 45H91M22 65H72" stroke="#31251B" stroke-opacity="0.33" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <text x="96" y="495" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="31" font-weight="900" fill="#31251B">给样板</text>
+        <text x="96" y="534" fill="#31251B" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" opacity="0.68">
+    <tspan x="96" dy="0">「照这个样子做。」</tspan><tspan x="96" dy="32">旧文案、旧表头、旧报表，</tspan><tspan x="96" dy="32">比十句形容词更有用。</tspan>
+  </text>
+  </g>
+    <g transform="rotate(0.5 800 443)">
+    <rect x="576" y="238" width="448" height="410" rx="8" fill="#FFF9F0" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="576" y="238" width="448" height="76" rx="8" fill="#F2DECB" opacity="0.7"/>
+        <text x="604" y="271" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#C96F3D">02 / LIMIT</text>
+        <rect x="630" y="335" width="190" height="118" rx="8" fill="#F2DECB" stroke="#C96F3D" stroke-width="2.5" stroke-dasharray="10 8"/>
+        <path d="M659 398H792" stroke="#C96F3D" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="826" cy="354" r="28" fill="#C96F3D"/>
+        <path d="M815 354H837M826 343V365" stroke="#FFF9F0" stroke-width="3" stroke-linecap="round"/>
+        <text x="604" y="495" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="31" font-weight="900" fill="#31251B">划边界</text>
+        <text x="604" y="534" fill="#31251B" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" opacity="0.68">
+    <tspan x="604" dy="0">「只改错别字，不要改结构。」</tspan><tspan x="604" dy="32">告诉它哪里不许碰，</tspan><tspan x="604" dy="32">边界越明确，返工越少。</tspan>
+  </text>
+  </g>
+    <g transform="rotate(-0.6 1308 455)">
+    <rect x="1084" y="250" width="448" height="410" rx="8" fill="#31251B" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="1084" y="250" width="448" height="76" rx="8" fill="#FFF9F0" opacity="0.08"/>
+        <text x="1112" y="283" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#DFA17C">03 / ASK</text>
+        <circle cx="1167" cy="375" r="61" fill="none" stroke="#DFA17C" stroke-width="3"/>
+        <text x="1167" y="394" text-anchor="middle" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="68" font-weight="900" fill="#DFA17C">?</text>
+        <path d="M1243 400C1284 358 1334 441 1379 394C1413 358 1444 393 1472 374" fill="none" stroke="#FFF9F0" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 9"/>
+        <path d="M1459 369L1474 373L1469 388" fill="none" stroke="#FFF9F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1112" y="495" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="31" font-weight="900" fill="#FFF9F0">留退路</text>
+        <text x="1112" y="534" fill="#FFF9F0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" opacity="0.72">
+    <tspan x="1112" dy="0">「不确定的地方先问我，不要编。」</tspan><tspan x="1112" dy="32">缺信息时先停一下，</tspan><tspan x="1112" dy="32">比看似完整的猜测省时间。</tspan>
+  </text>
+  </g>
+    <g transform="rotate(0 800 742)">
+    <rect x="68" y="690" width="1464" height="104" rx="8" fill="#F2DECB" stroke="none" stroke-width="0" filter="url(#smallShadow)"/>
+    <text x="98" y="724" font-family="Noto Sans SC, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#C96F3D">ONE MORE THING</text>
+        <text x="98" y="759" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="25" font-weight="900" fill="#31251B">不满意就直说「不对，重来，按 XX 改」。</text>
+        <text x="1502" y="742" text-anchor="end" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#31251B" opacity="0.56">不要重新开一个对话</text>
+  </g>
+  
+
+    <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+      <path d="M64 827H1536" stroke="#31251B" opacity="0.17"/>
+      <text x="64" y="857" font-size="15" font-weight="500" opacity="0.6">不满意就在原对话里说「按 XX 改」，前面纠正过的内容都还在。</text>
+      <text x="1536" y="857" text-anchor="end" font-size="12" font-weight="700" letter-spacing="1.8" fill="#C96F3D">PAPER STUDY · TACTICS / THREE SMALL MOVES</text>
+    </g>
+  </g>
+  <rect width="1600" height="900" fill="url(#grain)" opacity="0.23"/>
+</svg>

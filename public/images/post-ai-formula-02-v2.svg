@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9F0"/>
+      <stop offset="0.5" stop-color="#FBF3E7"/>
+      <stop offset="1" stop-color="#F4E4D2"/>
+    </linearGradient>
+    <radialGradient id="light" cx="13%" cy="3%" r="82%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="0.52" stop-color="#FFF6E9" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FBF3E7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#31251B" flood-opacity="0.13"/>
+    </filter>
+    <filter id="smallShadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#31251B" flood-opacity="0.12"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="12" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.12"/>
+      </feComponentTransfer>
+    </filter>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" fill="#31251B" opacity="0.055"/>
+    </pattern>
+    <clipPath id="pageClip"><rect x="40" y="40" width="1520" height="820" rx="3"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#light)"/>
+  <rect x="36" y="36" width="1528" height="828" fill="url(#dotGrid)" opacity="0.72"/>
+  <g clip-path="url(#pageClip)">
+    <g fill="none" stroke="#31251B" opacity="0.12">
+      <rect x="38" y="38" width="1524" height="824" rx="2"/>
+      <path d="M64 78H1536"/>
+    </g>
+
+    <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+      <circle cx="68" cy="51" r="7" fill="#C96F3D"/>
+      <text x="88" y="58" font-size="17" font-weight="600" letter-spacing="2">FIELD NOTES / 方法手记</text>
+      <text x="1536" y="58" text-anchor="end" font-size="14" font-weight="600" letter-spacing="1.7" opacity="0.55">ILLUSTRATION 02</text>
+      <text x="64" y="116" font-size="16" font-weight="700" letter-spacing="3" fill="#C96F3D">METAPHOR / EYES TO HANDS</text>
+      <text x="62" y="166" font-family="Source Han Serif SC Heavy, Noto Serif CJK SC, SimSun, serif" font-size="49" font-weight="900" letter-spacing="-0.8">一个比喻讲透它</text>
+      <text x="64" y="202" font-size="20" font-weight="400" opacity="0.66">眼睛看输入，耳朵听要求，大脑想办法，手脚去干活，最后交出作品</text>
+    </g>
+
+    
+    <path d="M224 455C304 390 341 523 419 455C495 390 536 522 617 455C693 390 739 523 815 455C889 390 934 522 1010 455C1090 389 1129 522 1209 455C1287 391 1368 514 1450 455" fill="none" stroke="#C96F3D" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity="0.82"/>
+    <path d="M292 476L326 476M316.47372055837116 481.5L326 476L316.47372055837116 470.5" fill="none" stroke="#C96F3D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M672 476L706 476M696.4737205583712 481.5L706 476L696.4737205583712 470.5" fill="none" stroke="#C96F3D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1052 476L1086 476M1076.4737205583713 481.5L1086 476L1076.4737205583713 470.5" fill="none" stroke="#C96F3D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1432 476L1466 476M1456.4737205583713 481.5L1466 476L1456.4737205583713 470.5" fill="none" stroke="#C96F3D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="rotate(-1.2 209 435)">
+    <rect x="74" y="270" width="270" height="330" rx="8" fill="#F2DECB" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="74" y="270" width="270" height="68" rx="8" fill="#DFA17C" opacity="0.25"/>
+        <text x="98" y="301" font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#C96F3D">01 / SEE</text>
+        <path d="M110 390C143 348 181 348 214 390C181 432 143 432 110 390Z" fill="#FFF9F0" stroke="#C96F3D" stroke-width="2.5"/>
+        <circle cx="162" cy="390" r="17" fill="#C96F3D"/>
+        <circle cx="162" cy="390" r="6" fill="#31251B"/>
+        <text x="98" y="468" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="27" font-weight="900" fill="#31251B">眼睛 = 输入</text>
+        <text x="98" y="510" fill="#31251B" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" opacity="0.66">
+    <tspan x="98" dy="0">看文件、截图、表格</tspan><tspan x="98" dy="27">先把原料看全</tspan>
+  </text>
+  </g>
+    <g transform="rotate(0.8 517 447)">
+    <rect x="382" y="282" width="270" height="330" rx="8" fill="#FFF9F0" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="382" y="282" width="270" height="68" rx="8" fill="#F2DECB" opacity="0.65"/>
+        <text x="406" y="313" font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#C96F3D">02 / LISTEN</text>
+        <path d="M442 369C442 346 460 330 485 330C502 330 515 340 520 354C535 356 546 369 546 384C546 402 530 417 512 417H457C439 417 424 403 424 386C424 376 431 368 442 369Z" fill="#E5B995" stroke="#C96F3D" stroke-width="2.3"/>
+        <path d="M461 381C470 392 481 397 492 397C505 397 518 390 528 378" fill="none" stroke="#31251B" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="406" y="468" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="27" font-weight="900" fill="#31251B">耳朵 = 提示</text>
+        <text x="406" y="510" fill="#31251B" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" opacity="0.66">
+    <tspan x="406" dy="0">听清目的与标准</tspan><tspan x="406" dy="27">别只丢一个动作名</tspan>
+  </text>
+  </g>
+    <g transform="rotate(-0.5 825 435)">
+    <rect x="690" y="270" width="270" height="330" rx="8" fill="#E5B995" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="690" y="270" width="270" height="68" rx="8" fill="#C96F3D" opacity="0.16"/>
+        <text x="714" y="301" font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#31251B">03 / THINK</text>
+        <circle cx="826" cy="385" r="49" fill="none" stroke="#31251B" stroke-width="3"/>
+        <path d="M794 396C803 374 812 401 826 378C837 360 848 398 856 371M825 330V319M825 442V451M773 385H762M891 385H880M780 341L790 351M861 422L871 432M860 341L850 351M791 429L781 439" fill="none" stroke="#C96F3D" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="826" cy="385" r="6" fill="#31251B"/>
+        <text x="714" y="468" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="27" font-weight="900" fill="#31251B">大脑 = AI</text>
+        <text x="714" y="510" fill="#31251B" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" opacity="0.66">
+    <tspan x="714" dy="0">理解、判断、想办法</tspan><tspan x="714" dy="27">把零散信息串起来</tspan>
+  </text>
+  </g>
+    <g transform="rotate(0.9 1133 447)">
+    <rect x="998" y="282" width="270" height="330" rx="8" fill="#FFF9F0" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="998" y="282" width="270" height="68" rx="8" fill="#F2DECB" opacity="0.65"/>
+        <text x="1022" y="313" font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#C96F3D">04 / MAKE</text>
+        <path d="M1079 358C1091 343 1111 341 1127 350L1107 370L1113 394L1137 400L1157 380C1166 398 1161 419 1145 431C1131 441 1115 442 1102 435L1074 466L1054 445L1082 413C1073 401 1072 376 1079 358Z" fill="#C96F3D"/>
+        <circle cx="1062" cy="445" r="8" fill="#31251B"/>
+        <text x="1022" y="468" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="27" font-weight="900" fill="#31251B">手 = 工具</text>
+        <text x="1022" y="510" fill="#31251B" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" opacity="0.66">
+    <tspan x="1022" dy="0">真正去查、去写、去跑</tspan><tspan x="1022" dy="27">把判断变成动作</tspan>
+  </text>
+  </g>
+    <g transform="rotate(-0.8 1421 435)">
+    <rect x="1306" y="270" width="230" height="330" rx="8" fill="#31251B" stroke="none" stroke-width="0" filter="url(#paperShadow)"/>
+    <rect x="1306" y="270" width="230" height="68" rx="8" fill="#FFF9F0" opacity="0.08"/>
+        <text x="1330" y="301" font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#DFA17C">05 / DELIVER</text>
+        <rect x="1344" y="344" width="137" height="91" rx="5" fill="#FFF9F0"/>
+        <path d="M1364 370H1458M1364 388H1436M1364 406H1418" stroke="#31251B" stroke-opacity="0.34" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="1474" cy="434" r="20" fill="#C96F3D"/>
+        <path d="M1464 434L1471 441L1485 425" fill="none" stroke="#FFF9F0" stroke-width="3" stroke-linecap="round"/>
+        <text x="1330" y="468" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="27" font-weight="900" fill="#FFF9F0">作品 = 交付</text>
+        <text x="1330" y="510" fill="#FFF9F0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" opacity="0.7">
+    <tspan x="1330" dy="0">表格、文件或结论</tspan><tspan x="1330" dy="27">能直接用才算完成</tspan>
+  </text>
+  </g>
+    <g transform="rotate(0 800 724)">
+    <rect x="64" y="666" width="1472" height="116" rx="8" fill="#F2DECB" stroke="none" stroke-width="0" filter="url(#smallShadow)"/>
+    <circle cx="111" cy="724" r="21" fill="#C96F3D"/>
+        <path d="M99 724L107 732L124 712" fill="none" stroke="#FFF9F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="151" y="717" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="25" font-weight="900" fill="#31251B">整套手 = 技能</text>
+        <text x="151" y="746" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#31251B" opacity="0.58">把跑顺的流程固化下来，下次一句话就能复用。</text>
+  </g>
+  
+
+    <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+      <path d="M64 827H1536" stroke="#31251B" opacity="0.17"/>
+      <text x="64" y="857" font-size="15" font-weight="500" opacity="0.6">整套手 = 技能；跑顺一次的流程，可以固化下来反复调用。</text>
+      <text x="1536" y="857" text-anchor="end" font-size="12" font-weight="700" letter-spacing="1.8" fill="#C96F3D">PAPER STUDY · METAPHOR / EYES TO HANDS</text>
+    </g>
+  </g>
+  <rect width="1600" height="900" fill="url(#grain)" opacity="0.23"/>
+</svg>
