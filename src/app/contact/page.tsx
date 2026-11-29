@@ -27,16 +27,14 @@ export default function ContactPage() {
     }
 
     try {
-      const formData = new URLSearchParams();
-      formData.append('form-name', 'contact');
-      formData.append('name', name);
-      formData.append('email', email);
-      formData.append('message', message);
+      const formData = new FormData(e.currentTarget);
+      const body = new URLSearchParams();
+      formData.forEach((value, key) => body.append(key, String(value)));
 
       await fetch('/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: formData.toString(),
+        body: body.toString(),
       });
     } catch {
       // 本地开发环境下忽略网络请求错误，直接展示成功态
@@ -123,10 +121,18 @@ export default function ContactPage() {
                 name="contact"
                 method="POST"
                 data-netlify="true"
+                netlify-honeypot="bot-field"
                 onSubmit={handleSubmit}
                 className="space-y-6"
               >
                 <input type="hidden" name="form-name" value="contact" />
+
+                <p className="hidden" aria-hidden="true">
+                  <label>
+                    Don’t fill this out if you’re human:
+                    <input name="bot-field" tabIndex={-1} autoComplete="off" />
+                  </label>
+                </p>
 
                 {error && (
                   <div className="p-3.5 rounded-lg bg-error/10 text-error text-xs font-medium">
@@ -145,6 +151,7 @@ export default function ContactPage() {
                     type="text"
                     id="form-name"
                     name="name"
+                    required
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="你的名字"
@@ -163,6 +170,7 @@ export default function ContactPage() {
                     type="email"
                     id="form-email"
                     name="email"
+                    required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="your@email.com"
@@ -181,6 +189,7 @@ export default function ContactPage() {
                     id="form-message"
                     name="message"
                     rows={6}
+                    required
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     placeholder="想说些什么..."
