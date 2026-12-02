@@ -67,7 +67,7 @@ export default async function WorkDetailPage({
           </span>
           <span className="text-xs text-on-surface-variant">·</span>
           <span className="inline-flex items-center rounded-full border border-primary/15 bg-primary/[0.08] px-2.5 py-1 text-xs font-medium text-primary">
-            {work.scenario}
+            {work.category}
           </span>
         </div>
         <h1
@@ -79,11 +79,14 @@ export default async function WorkDetailPage({
         <p className="mt-4 text-[17px] text-on-surface-variant leading-8">
           {work.summary}
         </p>
+        <p className="mt-3 text-sm text-on-surface-variant/75 leading-relaxed">
+          {work.scenario}
+        </p>
       </section>
 
       {/* 封面大图 */}
       <section className="mb-14">
-        <div className="aspect-[2/1] relative rounded-xl overflow-hidden bg-surface-container shadow-card">
+        <div className="aspect-[16/10] relative rounded-xl overflow-hidden bg-surface-container shadow-card">
           <Image
             src={work.coverImage}
             alt={work.title}

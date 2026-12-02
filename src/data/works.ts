@@ -27,6 +27,7 @@ export const WORK_ITEMS: WorkItem[] = [
     slug: 'batch-label-printer',
     summary: '输入一批物料批号，自动查台账、算份数、批量打印物料合格证。',
     coverImage: '/images/work-batch-label-printer-cover-v2.webp',
+    category: '效率工具',
     scenario:
       '仓库物料入库合格时要贴合格证，「手动录入 + 按经验数算份数 + 一张张套模板打印」压缩成一次点击。',
     tags: ['Python', 'Tkinter', 'openpyxl', 'COM 自动化', 'SQLite', 'PyInstaller'],
@@ -76,6 +77,64 @@ export const WORK_ITEMS: WorkItem[] = [
       {
         image: '/images/work-batch-label-printer-shot-05.webp',
         caption: '最终输出：保留原模板格式的物料合格证',
+      },
+    ],
+  },
+  {
+    id: '2',
+    title: '药品 GMP 刷题',
+    slug: 'gmp-quiz',
+    summary:
+      '把 1,259 道 GMP 法规题装进一部可以离线刷题的手机，用碎片时间完成练习、错题复盘和模拟考。',
+    coverImage: '/images/work-gmp-quiz-cover-v4.webp',
+    category: '学习工具',
+    scenario:
+      '车间与 QA 同事很难专门抽时间啃法规。这个 App 把题库放进手机，让等公交车、睡觉前的碎片时间也能随手刷两道。',
+    tags: ['HTML/CSS/JS', 'Capacitor', 'Android', 'localStorage', '离线可用'],
+    background:
+      '干质量这行，药品管理法、中国 GMP、EU GMP、美国 cGMP、ICH 九类法规堆在一起，条文又多又碎。对着干巴巴的法规 PDF 死磕实在太枯燥，在车间也不方便打开电脑翻文件，于是干脆把条文拆解成 1,259 道练习题，做成一部不联网也能随时刷的安卓 App。',
+    solutions: [
+      {
+        step: 1,
+        title: '先把题库做成可追溯的数据',
+        description:
+          '每道题都记录题型、章节、正确答案、解析和法规出处。解析尽量保留法规原文，错了可以顺着条款号翻回去，而不是只记住一个答案。',
+      },
+      {
+        step: 2,
+        title: '用一套轻量前端撑起完整 App',
+        description:
+          '界面用 HTML/CSS/JS 编写，判分、错题、收藏和学习记录都放在前端处理，再通过 Capacitor 套上安卓壳。页面轻、改起来直接，也不需要额外维护一套复杂的移动端框架。',
+      },
+      {
+        step: 3,
+        title: '把离线可用作为硬要求',
+        description:
+          '题库直接打进安装包，学习进度写入 localStorage，不依赖账号和服务器。断网、信号差都不会打断练习，打开手机就能继续上次的位置。',
+      },
+      {
+        step: 4,
+        title: '让解析真的能帮助理解',
+        description:
+          '专业英文配〔译注〕并支持一键关闭；答题后展示准确解析、法规原文和条款来源。考试模式默认关闭中文译注，尽量贴近真实读题环境。',
+      },
+      {
+        step: 5,
+        title: '模拟考按真实节奏设计',
+        description:
+          '100 题、45 分钟、60 分及格，交卷后统一判分。答题卡可以跳题并标记未答状态，做完一场就知道自己的时间分配和薄弱章节在哪里。',
+      },
+    ],
+    previewImage: '/images/work-gmp-quiz-shot-01.webp',
+    previewCaption: '首页：四种练习模式、法规专题和最近学习数据集中在同一屏',
+    previews: [
+      {
+        image: '/images/work-gmp-quiz-shot-02.webp',
+        caption: '答题与解析：中文译注可切换，错题能直接对应法规原文',
+      },
+      {
+        image: '/images/work-gmp-quiz-shot-03.webp',
+        caption: '模拟考与错题本：答题卡、成绩页和错题归档形成完整练习闭环',
       },
     ],
   },

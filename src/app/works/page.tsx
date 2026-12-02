@@ -4,7 +4,7 @@ import WorksListClient from '@/components/works/WorksListClient';
 
 export const metadata: Metadata = {
   title: '作品',
-  description: '会一点点AI的大博的 AI 实践作品，新的项目正在整理中。',
+  description: '把药品质量工作中的真实问题做成工具：离线 GMP 刷题 App 与物料批号打印助手。',
 };
 
 export default function WorksPage() {
@@ -25,7 +25,7 @@ export default function WorksPage() {
           作品
         </h1>
         <p className="font-serif italic text-on-surface-variant/75 text-base sm:text-lg mt-3">
-          用 AI 创造的实际案例
+          把工作中的真实问题，做成能落地的小工具
         </p>
       </section>
 

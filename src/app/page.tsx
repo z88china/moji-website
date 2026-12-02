@@ -5,7 +5,7 @@ import { BLOG_POSTS } from '@/data/posts';
 import { WORK_ITEMS } from '@/data/works';
 
 export default function HomePage() {
-  const latestPosts = BLOG_POSTS.slice(0, 3);
+  const latestPosts = BLOG_POSTS.slice(0, 2);
   const featuredWorks = WORK_ITEMS.slice(0, 2);
 
   return (
@@ -119,70 +119,36 @@ export default function HomePage() {
             </p>
           </div>
         ) : (
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6">
-          {/* 第 1 篇大卡片（桌面占 7 列） */}
-          {latestPosts[0] && (
-            <article className="lg:col-span-7 group">
-              <Link href={`/blog/${latestPosts[0].slug}`} className="block">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {latestPosts.map((post) => (
+            <article key={post.id} className="group">
+              <Link href={`/blog/${post.slug}`} className="block">
                 <div className="aspect-[16/10] relative rounded-xl overflow-hidden mb-5 bg-surface-container shadow-card">
                   <Image
-                    src={latestPosts[0].coverImage}
-                    alt={latestPosts[0].title}
+                    src={post.coverImage}
+                    alt={post.title}
                     fill
-                    sizes="(max-width: 1024px) 100vw, 58vw"
+                    sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-cover group-hover:scale-[1.02] transition-transform duration-500"
                   />
                 </div>
                 <div className="space-y-3">
                   <div className="flex items-center gap-3">
                     <span className="text-xs font-medium text-primary bg-primary/10 px-2.5 py-1 rounded">
-                      {latestPosts[0].category}
+                      {post.category}
                     </span>
-                    <span className="text-xs text-on-surface-variant">{latestPosts[0].publishedAt}</span>
+                    <span className="text-xs text-on-surface-variant">{post.publishedAt}</span>
                   </div>
                   <h3 className="font-serif text-xl sm:text-2xl font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">
-                    {latestPosts[0].title}
+                    {post.title}
                   </h3>
-                  <p className="text-sm text-on-surface-variant leading-relaxed max-w-lg">
-                    {latestPosts[0].summary}
+                  <p className="text-sm text-on-surface-variant leading-relaxed line-clamp-3">
+                    {post.summary}
                   </p>
                 </div>
               </Link>
             </article>
-          )}
-
-          {/* 右侧 2 篇小卡片（桌面占 5 列） */}
-          <div className="lg:col-span-5 flex flex-col gap-6 justify-between">
-            {latestPosts.slice(1, 3).map((post) => (
-              <article key={post.id} className="group flex-1">
-                <Link href={`/blog/${post.slug}`} className="flex gap-4 h-full items-center">
-                  <div className="w-28 h-24 sm:w-32 sm:h-28 relative shrink-0 rounded-lg overflow-hidden bg-surface-container">
-                    <Image
-                      src={post.coverImage}
-                      alt={post.title}
-                      fill
-                      sizes="128px"
-                      className="object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                  </div>
-                  <div className="flex-1 flex flex-col justify-center space-y-2">
-                    <div className="flex items-center gap-2">
-                      <span className="text-xs font-medium text-primary bg-primary/10 px-2 py-0.5 rounded">
-                        {post.category}
-                      </span>
-                      <span className="text-xs text-on-surface-variant">{post.publishedAt}</span>
-                    </div>
-                    <h3 className="font-serif text-sm sm:text-base font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug line-clamp-2">
-                      {post.title}
-                    </h3>
-                    <p className="text-xs text-on-surface-variant line-clamp-2">
-                      {post.summary}
-                    </p>
-                  </div>
-                </Link>
-              </article>
-            ))}
-          </div>
+          ))}
         </div>
         )}
       </section>
@@ -216,7 +182,7 @@ export default function HomePage() {
             {featuredWorks.map((work) => (
               <article key={work.id} className="group">
                 <Link href={`/works/${work.slug}`} className="block">
-                  <div className="aspect-[4/3] relative rounded-xl overflow-hidden bg-surface-container mb-4 shadow-card">
+                  <div className="aspect-[16/10] relative rounded-xl overflow-hidden bg-surface-container mb-4 shadow-card">
                     <Image
                       src={work.coverImage}
                       alt={work.title}

@@ -17,6 +17,7 @@ export interface WorkItem {
   slug: string;
   summary: string;
   coverImage: string;
+  category: string;
   scenario: string;
   tags: string[];
   link?: string;

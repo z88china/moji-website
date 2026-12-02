@@ -7,27 +7,27 @@ import { BriefcaseBusiness, Search, ArrowRight, X } from 'lucide-react';
 import { WorkItem } from '@/types/content';
 
 export default function WorksListClient({ works }: { works: WorkItem[] }) {
-  const [selectedScenario, setSelectedScenario] = useState<string>('全部');
+  const [selectedCategory, setSelectedCategory] = useState<string>('全部');
   const [searchQuery, setSearchQuery] = useState<string>('');
 
-  const scenarios = useMemo(() => {
+  const categories = useMemo(() => {
     const set = new Set<string>(['全部']);
-    works.forEach((w) => set.add(w.scenario));
+    works.forEach((w) => set.add(w.category));
     return Array.from(set);
   }, [works]);
 
   const filteredWorks = useMemo(() => {
     return works.filter((work) => {
-      const matchScenario = selectedScenario === '全部' || work.scenario === selectedScenario;
+      const matchCategory = selectedCategory === '全部' || work.category === selectedCategory;
       const q = searchQuery.trim().toLowerCase();
       const matchSearch =
         !q ||
         work.title.toLowerCase().includes(q) ||
         work.summary.toLowerCase().includes(q) ||
         work.tags.some((t) => t.toLowerCase().includes(q));
-      return matchScenario && matchSearch;
+      return matchCategory && matchSearch;
     });
-  }, [works, selectedScenario, searchQuery]);
+  }, [works, selectedCategory, searchQuery]);
 
   if (works.length === 0) {
     return (
@@ -45,21 +45,21 @@ export default function WorksListClient({ works }: { works: WorkItem[] }) {
     <>
       {/* 场景筛选与搜索 */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-outline-variant/30 pb-4 mb-12">
-        <div className="flex items-center gap-5 overflow-x-auto no-scrollbar">
-          {scenarios.map((sc) => {
-            const active = selectedScenario === sc;
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+          {categories.map((category) => {
+            const active = selectedCategory === category;
             return (
               <button
-                key={sc}
+                key={category}
                 type="button"
-                onClick={() => setSelectedScenario(sc)}
+                onClick={() => setSelectedCategory(category)}
                 className={`text-sm font-medium whitespace-nowrap pb-1 transition-colors ${
                   active
                     ? 'text-on-surface border-b-2 border-primary'
                     : 'text-on-surface-variant hover:text-on-surface'
                 }`}
               >
-                {sc}
+                {category}
               </button>
             );
           })}
@@ -94,7 +94,7 @@ export default function WorksListClient({ works }: { works: WorkItem[] }) {
           <button
             type="button"
             onClick={() => {
-              setSelectedScenario('全部');
+              setSelectedCategory('全部');
               setSearchQuery('');
             }}
             className="text-xs font-medium text-primary border-b border-primary pb-0.5 mt-2"
@@ -137,7 +137,7 @@ export default function WorksListClient({ works }: { works: WorkItem[] }) {
                         {numberStr}
                       </span>
                       <span className="text-xs text-primary bg-primary/10 px-2 py-0.5 rounded">
-                        {work.scenario}
+                        {work.category}
                       </span>
                     </div>
 

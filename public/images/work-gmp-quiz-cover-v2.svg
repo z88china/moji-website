@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="warm-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9EF"/>
+      <stop offset="0.5" stop-color="#FBF3E7"/>
+      <stop offset="1" stop-color="#F3E2CF"/>
+    </linearGradient>
+    <radialGradient id="sunlight" cx="14%" cy="4%" r="76%">
+      <stop offset="0" stop-color="#FFFDF8" stop-opacity="0.98"/>
+      <stop offset="0.62" stop-color="#FFF7EA" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#FBF3E7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="phone-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#F7EBDD"/>
+    </linearGradient>
+    <linearGradient id="terracotta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D88758"/>
+      <stop offset="1" stop-color="#B95631"/>
+    </linearGradient>
+    <filter id="phone-shadow" x="-35%" y="-30%" width="170%" height="175%">
+      <feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#31251B" flood-opacity="0.17"/>
+    </filter>
+    <filter id="card-shadow" x="-40%" y="-35%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#31251B" flood-opacity="0.13"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" seed="47" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.12"/>
+      </feComponentTransfer>
+    </filter>
+    <pattern id="fine-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#31251B" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#warm-light)"/>
+  <rect width="1600" height="1000" fill="url(#sunlight)"/>
+  <rect width="1600" height="1000" fill="url(#fine-grid)"/>
+
+  <g fill="none" stroke="#31251B">
+    <rect x="38" y="38" width="1524" height="924" opacity="0.11"/>
+    <path d="M80 106H1520" opacity="0.2"/>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+    <circle cx="84" cy="78" r="7" fill="#C96F3D"/>
+    <text x="106" y="86" font-size="18" font-weight="600" letter-spacing="2.2">FIELD NOTES / 个人工作与 AI</text>
+    <text x="1520" y="86" text-anchor="end" font-size="16" font-weight="500" letter-spacing="1.6" opacity="0.62">2026 · PROJECT</text>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif">
+    <text x="82" y="169" fill="#C96F3D" font-size="19" font-weight="700" letter-spacing="3.2">SELECTED WORK / 02</text>
+    <rect x="82" y="187" width="58" height="5" rx="2.5" fill="#C96F3D"/>
+  </g>
+
+  <g font-family="Source Han Serif SC Heavy, Noto Serif CJK SC, SimSun, serif" fill="#31251B">
+    <text x="76" y="300" font-size="82" font-weight="900" letter-spacing="-2">药品 GMP</text>
+    <text x="76" y="400" font-size="96" font-weight="900" letter-spacing="2">刷题</text>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+    <text x="82" y="478" font-size="29" font-weight="400" opacity="0.82">1,259 道法规题，装进一部手机。</text>
+    <text x="82" y="522" font-size="29" font-weight="400" opacity="0.82">碎片时间刷两道，离线也能继续。</text>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600">
+    <g transform="translate(82 586)">
+      <rect width="132" height="46" rx="23" fill="none" stroke="#31251B" stroke-opacity="0.3"/>
+      <text x="66" y="30" text-anchor="middle" fill="#31251B">1,259 道题</text>
+    </g>
+    <g transform="translate(226 586)">
+      <rect width="132" height="46" rx="23" fill="none" stroke="#31251B" stroke-opacity="0.3"/>
+      <text x="66" y="30" text-anchor="middle" fill="#31251B">离线可用</text>
+    </g>
+    <g transform="translate(370 586)">
+      <rect width="152" height="46" rx="23" fill="none" stroke="#31251B" stroke-opacity="0.3"/>
+      <text x="76" y="30" text-anchor="middle" fill="#31251B">模拟考 45 分钟</text>
+    </g>
+  </g>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+    <path d="M82 861H710" stroke="#31251B" stroke-opacity="0.22"/>
+    <text x="82" y="909" font-size="21" font-weight="500" opacity="0.65">法规原文 · 错题复盘 · 离线刷题</text>
+    <text x="710" y="909" text-anchor="end" font-size="15" font-weight="600" letter-spacing="1.6" opacity="0.46">ANDROID APP</text>
+  </g>
+
+  <g opacity="0.97">
+    <circle cx="1195" cy="520" r="350" fill="#C96F3D" opacity="0.06"/>
+    <text x="1475" y="770" text-anchor="end" font-family="Source Han Serif SC Heavy, SimSun, serif" font-size="178" font-weight="900" fill="#C96F3D" opacity="0.055">1259</text>
+
+    <g transform="translate(836 258) rotate(-8)" filter="url(#card-shadow)">
+      <rect width="215" height="410" rx="30" fill="#F3E0CC"/>
+      <rect x="14" y="18" width="187" height="42" rx="12" fill="#FFF9F0" opacity="0.9"/>
+      <text x="29" y="45" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#31251B" opacity="0.55">按知识点练习</text>
+      <g font-family="Noto Sans SC, sans-serif" font-size="12" fill="#31251B">
+        <rect x="22" y="77" width="171" height="50" rx="9" fill="#FFF9F0"/>
+        <text x="38" y="98" font-weight="700">EU GMP Annex 1</text>
+        <text x="38" y="116" opacity="0.5">无菌药品 · 共 3 题</text>
+        <rect x="22" y="138" width="171" height="50" rx="9" fill="#FFF9F0"/>
+        <text x="38" y="159" font-weight="700">EU GMP Part II</text>
+        <text x="38" y="177" opacity="0.5">原料药 · 共 29 题</text>
+        <rect x="22" y="199" width="171" height="50" rx="9" fill="#FFF9F0"/>
+        <text x="38" y="220" font-weight="700">GMP 附录·原料药</text>
+        <text x="38" y="238" opacity="0.5">2010 版 · 共 23 题</text>
+        <rect x="22" y="260" width="171" height="50" rx="9" fill="#FFF9F0"/>
+        <text x="38" y="281" font-weight="700">ICH Q7</text>
+        <text x="38" y="299" opacity="0.5">原料药 GMP · 共 20 题</text>
+        <rect x="22" y="321" width="171" height="50" rx="9" fill="#FFF9F0"/>
+        <text x="38" y="342" font-weight="700">ICH Q10</text>
+        <text x="38" y="360" opacity="0.5">质量体系 · 共 14 题</text>
+      </g>
+    </g>
+
+    <g transform="translate(1320 293) rotate(8)" filter="url(#card-shadow)">
+      <rect width="196" height="380" rx="28" fill="#F5E6D6"/>
+      <rect x="15" y="18" width="166" height="42" rx="12" fill="#FFF9F0"/>
+      <text x="98" y="45" text-anchor="middle" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#31251B">按法规来源练习</text>
+      <g font-family="Noto Sans SC, sans-serif" font-size="11" fill="#31251B">
+        <rect x="22" y="77" width="152" height="45" rx="8" fill="#FFF9F0"/>
+        <text x="35" y="95" font-weight="700">药品 GMP</text>
+        <text x="35" y="111" opacity="0.5">正文与附录 · 708 题</text>
+        <rect x="22" y="132" width="152" height="45" rx="8" fill="#FFF9F0"/>
+        <text x="35" y="150" font-weight="700">药品管理法</text>
+        <text x="35" y="166" opacity="0.5">2019 修订 · 89 题</text>
+        <rect x="22" y="187" width="152" height="45" rx="8" fill="#FFF9F0"/>
+        <text x="35" y="205" font-weight="700">EU GMP</text>
+        <text x="35" y="221" opacity="0.5">欧盟 GMP · 32 题</text>
+        <rect x="22" y="242" width="152" height="45" rx="8" fill="#FFF9F0"/>
+        <text x="35" y="260" font-weight="700">ICH 指导原则</text>
+        <text x="35" y="276" opacity="0.5">Q7 / Q10 · 154 题</text>
+        <rect x="22" y="297" width="152" height="45" rx="8" fill="#FFF9F0"/>
+        <text x="35" y="315" font-weight="700">巴西 GMP</text>
+        <text x="35" y="331" opacity="0.5">RDC 658/2022 · 19 题</text>
+      </g>
+    </g>
+
+    <g transform="translate(1028 130)" filter="url(#phone-shadow)">
+      <rect width="326" height="724" rx="42" fill="#31251B" opacity="0.13"/>
+      <rect x="7" y="7" width="312" height="710" rx="37" fill="url(#phone-body)"/>
+      <rect x="16" y="16" width="294" height="692" rx="31" fill="#FFFDF9"/>
+
+      <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+        <text x="42" y="57" font-size="13" opacity="0.5">‹ 返回</text>
+        <text x="163" y="57" text-anchor="middle" font-size="16" font-weight="700">章节练习</text>
+        <text x="284" y="57" text-anchor="end" font-size="12" opacity="0.45">1 / 29</text>
+        <rect x="16" y="73" width="294" height="3" fill="#C96F3D"/>
+        <rect x="16" y="73" width="80" height="3" fill="#B95631"/>
+        <text x="38" y="103" font-size="11" font-weight="700" fill="#C96F3D" letter-spacing="1">单选题</text>
+        <text x="38" y="138" font-size="16" font-weight="600">依据相关法规，关于“Quality</text>
+        <text x="38" y="161" font-size="16" font-weight="600">Risk Management / 质量风险</text>
+        <text x="38" y="184" font-size="16" font-weight="600">管理”下列说法正确的是？</text>
+      </g>
+
+      <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12" fill="#31251B">
+        <rect x="30" y="207" width="266" height="61" rx="9" fill="#F4E8DA" stroke="#C96F3D"/>
+        <circle cx="49" cy="229" r="11" fill="#C96F3D"/>
+        <text x="49" y="233" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFDF9">A</text>
+        <text x="68" y="233">质量风险管理应贯穿原料药</text>
+        <text x="68" y="252">整个生命周期，采用前瞻性或</text>
+        <rect x="30" y="277" width="266" height="48" rx="8" fill="#FFFDF9" stroke="#E4D5C3"/>
+        <text x="41" y="305" font-weight="700">B</text>
+        <text x="65" y="305">药品监督管理部门有权对药品</text>
+        <rect x="30" y="334" width="266" height="48" rx="8" fill="#FFFDF9" stroke="#E4D5C3"/>
+        <text x="41" y="362" font-weight="700">C</text>
+        <text x="65" y="362">并非要求国家对药品实行上市</text>
+        <rect x="30" y="391" width="266" height="48" rx="8" fill="#FFFDF9" stroke="#E4D5C3"/>
+        <text x="41" y="419" font-weight="700">D</text>
+        <text x="65" y="419">物料接收和成品生产后无需按</text>
+      </g>
+
+      <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#31251B">
+        <path d="M30 456H296" stroke="#31251B" stroke-opacity="0.1"/>
+        <text x="30" y="483" font-size="12" font-weight="700" fill="#C96F3D">试题解析</text>
+        <text x="30" y="507" font-size="11" font-weight="700" fill="#7E9F7A">正确答案：A</text>
+        <text x="30" y="530" font-size="10.5" opacity="0.74">质量风险管理应贯穿原料药整个</text>
+        <text x="30" y="548" font-size="10.5" opacity="0.74">生命周期，采用前瞻性或回顾性</text>
+        <text x="30" y="566" font-size="10.5" opacity="0.74">方式对风险进行评估、控制。</text>
+        <rect x="30" y="586" width="266" height="27" rx="6" fill="#F6EADD"/>
+        <text x="42" y="604" font-size="10" fill="#C96F3D">法规来源：中国 GMP 质量管理规范</text>
+        <rect x="30" y="642" width="80" height="38" rx="9" fill="#F3EDE5"/>
+        <text x="70" y="666" text-anchor="middle" font-size="11" opacity="0.46">收藏</text>
+        <rect x="120" y="642" width="80" height="38" rx="9" fill="#F3EDE5"/>
+        <text x="160" y="666" text-anchor="middle" font-size="11" opacity="0.46">答题卡</text>
+        <rect x="210" y="642" width="86" height="38" rx="9" fill="url(#terracotta)"/>
+        <text x="253" y="666" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFDF9">下一题</text>
+      </g>
+    </g>
+
+    <g transform="translate(1218 676) rotate(-5)" filter="url(#card-shadow)">
+      <rect width="248" height="104" rx="9" fill="#FFF9F0"/>
+      <text x="22" y="31" font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#C96F3D" letter-spacing="1.2">MOCK EXAM</text>
+      <text x="22" y="61" font-family="Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#31251B">100 题 · 45 分钟</text>
+      <path d="M22 78H188" stroke="#31251B" stroke-opacity="0.15"/>
+      <text x="22" y="94" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#31251B" opacity="0.5">交卷后统一判分</text>
+    </g>
+  </g>
+
+  <rect width="1600" height="1000" fill="url(#grain)" opacity="0.22"/>
+</svg>
