@@ -27,6 +27,9 @@ const notoSansSC = Noto_Sans_SC({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? 'https://z88-website.netlify.app',
+  ),
   title: {
     default: '会一点点AI的大博 | AI 学习与实践记录',
     template: '%s | 会一点点AI的大博',

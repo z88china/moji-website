@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import { BLOG_POSTS } from '@/data/posts';
 import MarkdownRenderer from '@/components/blog/MarkdownRenderer';
+import ReadingProgress from '@/components/blog/ReadingProgress';
 import TableOfContents, { TocItem } from '@/components/blog/TableOfContents';
 
 function extractHeadings(markdown: string): TocItem[] {
@@ -48,7 +49,6 @@ export async function generateMetadata({
       title: post.title,
       description: post.summary,
       type: 'article',
-      images: [post.coverImage],
     },
   };
 }
@@ -69,6 +69,7 @@ export default async function BlogDetailPage({
 
   return (
     <div className="max-w-6xl mx-auto px-6 md:px-8">
+      <ReadingProgress targetSelector="#article-content" />
       {/* 文章头部 */}
       <section className="max-w-3xl pt-10 md:pt-16 pb-8 md:pb-10">
         <Link
@@ -116,7 +117,7 @@ export default async function BlogDetailPage({
 
       {/* 正文 + 右侧粘性目录 */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16">
-        <article className="lg:col-span-8 max-w-3xl">
+        <article id="article-content" className="lg:col-span-8 max-w-3xl">
           <MarkdownRenderer content={post.content} />
 
           {/* 标签 */}
