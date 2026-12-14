@@ -1,50 +1,86 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { Search, Zap, PenTool, GitBranch, MessageSquare, BookOpen } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowUpRight, Bot, MessageSquareText, Wrench } from 'lucide-react';
+import { CONTACT_EMAIL, SOCIAL_ACCOUNTS } from '@/data/socials';
 
 export const metadata: Metadata = {
   title: '关于我',
-  description: '了解会一点点AI的大博：药企质量管理人的 AI 实践经历、探索初心与创作愿景。',
+  description:
+    '了解会一点点AI的大博：药企质量管理一线十余年，专注离线优先的 AI 工具开发与本地工作流实践。',
 };
 
-const INTERESTS = [
-  { label: 'LLM 本地部署', icon: Search, color: 'text-primary bg-primary/10' },
-  { label: 'AI 实用工具探索', icon: Zap, color: 'text-success bg-success/10' },
-  { label: '办公与流程提效', icon: PenTool, color: 'text-warning bg-warning/10' },
-  { label: '提示词实践（Prompt）', icon: GitBranch, color: 'text-on-surface-variant bg-surface-container' },
-  { label: '个人知识库搭建', icon: MessageSquare, color: 'text-on-surface-variant bg-surface-container' },
-  { label: 'AI 建站与折腾记录', icon: BookOpen, color: 'text-on-surface-variant bg-surface-container' },
+const STORIES = [
+  {
+    chapter: 'Chapter 01',
+    label: '行业护城河',
+    title: '我的前半场',
+    content:
+      '管理过一年生产现场，在档案室深耕了五年，如今负责产品放行单与物料合格证的核发。这些看似枯燥的一线岗位，让我比纯互联网程序员更懂 GMP 合规边界、文档追溯的严谨性，以及基层日常工作里的真实痛点。',
+  },
+  {
+    chapter: 'Chapter 02',
+    label: 'AI 破壁',
+    title: '我的转折点',
+    content:
+      '从 2023 年接触 ChatGPT，到深入折腾 Ollama 本地大模型部署、多 Agent 协作与独立开发，我发现 AI 最大的价值不是炫技，而是把传统行业“老师傅的经验”和“重复繁琐的流程”，封装成安全、顺手的本地软件。',
+  },
+  {
+    chapter: 'Chapter 03',
+    label: '同行交流',
+    title: '我能提供什么',
+    content:
+      '我关心的是这些工具能不能真的回到现场：有人用、能解决问题，也知道自己的数据去了哪里。',
+  },
+];
+
+const EXCHANGE_TOPICS = [
+  {
+    title: '同行工具交流',
+    description: '免费体验医药合规离线工具，交流 GMP 与 AI 结合的真实落地场景。',
+    icon: Wrench,
+  },
+  {
+    title: '一线痛点探讨',
+    description: '如果你在车间、档案或放行岗位遇到反复折腾人的小问题，欢迎聊聊思路。',
+    icon: MessageSquareText,
+  },
+  {
+    title: '本地 AI 工作流分享',
+    description: '交流个人知识库（Obsidian）与本地大模型协同的实战与踩坑经验。',
+    icon: Bot,
+  },
 ];
 
 export default function AboutPage() {
   return (
     <div>
-      {/* 顶部 — 编辑式人物介绍 */}
-      <section className="px-6 md:px-8 pt-12 md:pt-16 pb-16 md:pb-20">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center md:items-end">
-          <div className="md:col-span-7">
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-8 h-px bg-primary/40" />
-              <span className="text-xs font-medium text-on-surface-variant tracking-widest uppercase">
+      <section className="px-6 pt-12 md:px-8 md:pt-16 pb-16 md:pb-20">
+        <div className="grid grid-cols-1 items-end gap-8 md:grid-cols-12">
+          <div className="md:col-span-8">
+            <div className="mb-6 flex items-center gap-3">
+              <div className="h-px w-8 bg-primary/40" />
+              <span className="text-xs font-medium uppercase tracking-widest text-on-surface-variant">
                 About Me
               </span>
             </div>
             <h1
-              className="font-serif text-on-surface leading-[1.12]"
-              style={{ fontSize: 'clamp(2.5rem, 5vw, 4.5rem)' }}
+              className="max-w-4xl font-serif font-semibold leading-[1.18] tracking-[-0.025em] text-on-surface"
+              style={{ fontSize: 'clamp(2.25rem, 4.8vw, 4.25rem)' }}
             >
-              你好，我是
+              我是大博，
               <br />
-              <span className="text-primary">会一点点AI的大博</span>
+              网名
+              <span className="text-primary">「会一点点AI的大博」</span>
             </h1>
-            <p className="font-serif italic text-on-surface-variant/75 text-base sm:text-lg mt-4">
-              药企质量管理人 / AI 实用主义者 / 折腾派学习者
+            <p className="mt-6 max-w-3xl text-[17px] leading-8 text-on-surface-variant">
+              药企质量管理一线十余年，现在是一名专注于离线优先方案的 AI 工具开发者。
             </p>
           </div>
 
-          <div className="md:col-span-5 flex justify-start md:justify-end">
+          <div className="flex justify-start md:col-span-4 md:justify-end">
             <div className="relative">
-              <div className="w-44 h-44 sm:w-56 sm:h-56 relative rounded-full overflow-hidden shadow-float ring-4 ring-surface border-2 border-outline-variant/30">
+              <div className="relative h-48 w-48 overflow-hidden rounded-full border-2 border-outline-variant/30 shadow-float ring-4 ring-surface sm:h-56 sm:w-56">
                 <Image
                   src="/avatar.jpg"
                   alt="会一点点AI的大博头像"
@@ -54,8 +90,8 @@ export default function AboutPage() {
                   className="object-cover"
                 />
               </div>
-              <div className="absolute -bottom-3 -left-3 font-serif italic text-on-surface-variant/60 text-xs">
-                AI · 2023
+              <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-outline-variant/60 bg-surface px-3 py-1 font-serif text-xs italic text-on-surface-variant shadow-card">
+                10年药企QA · 本地AI开发
               </div>
             </div>
           </div>
@@ -66,120 +102,122 @@ export default function AboutPage() {
         <div className="h-px bg-outline-variant/50" />
       </div>
 
-      {/* 个人故事 — 杂志专栏式排版 */}
-      <section className="px-6 md:px-8 py-16 md:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12">
-          {/* 左侧章节导航 */}
-          <div className="md:col-span-3">
-            <div className="md:sticky md:top-28 flex md:block gap-6 space-y-0 md:space-y-6">
-              <div>
-                <span className="text-xs font-medium text-on-surface-variant tracking-widest uppercase block mb-1">
-                  Chapter 01
+      <section className="px-6 py-16 md:px-8 md:py-20">
+        <div className="mx-auto max-w-4xl space-y-12">
+          {STORIES.map((story) => (
+            <article
+              key={story.chapter}
+              className="grid grid-cols-1 gap-4 rounded-2xl border border-outline-variant/50 bg-surface-container-lowest p-6 shadow-card md:grid-cols-12 md:gap-8 md:p-8"
+            >
+              <div className="md:col-span-3">
+                <span className="mb-2 block text-xs font-medium uppercase tracking-widest text-on-surface-variant">
+                  {story.chapter}
                 </span>
-                <span className="font-serif text-sm text-on-surface">起因</span>
-              </div>
-              <div>
-                <span className="text-xs font-medium text-on-surface-variant tracking-widest uppercase block mb-1">
-                  Chapter 02
+                <span className="font-serif text-base font-semibold text-primary">
+                  {story.label}
                 </span>
-                <span className="font-serif text-sm text-on-surface">转折</span>
               </div>
-              <div>
-                <span className="text-xs font-medium text-on-surface-variant tracking-widest uppercase block mb-1">
-                  Chapter 03
-                </span>
-                <span className="font-serif text-sm text-on-surface">愿景</span>
-              </div>
-            </div>
-          </div>
-
-          {/* 右侧正文 */}
-          <div className="md:col-span-8">
-            <div className="max-w-2xl space-y-8">
-              <p className="text-base text-on-surface leading-[1.9]">
-                在遇见 AI 之前，我在药企质量管理领域历练了十多年。从早年深入生产一线的现场把控，到后来驻守质量档案与放行把关的关键岗位，不同阶段的沉淀让我练就了严谨细腻的眼光，却也让我在日复一日的按部就班中，生出一种“有心折腾却无处施展”的沉闷感。直到 2023 年，我第一次用上了 ChatGPT，仿佛在平静的日常里推开了一扇新世界的大门。
-              </p>
-
-              <blockquote className="relative pl-6 sm:pl-8 py-3">
-                <div className="absolute left-0 top-0 bottom-0 w-px bg-primary/40" />
-                <p className="font-serif text-lg sm:text-xl text-on-surface italic leading-relaxed">
-                  “时代给普通人最好的礼物，
-                  <br className="hidden sm:inline" />
-                  就是在循规蹈矩的生活里，突然打开了一扇通往新世界的窗。”
+              <div className="md:col-span-9">
+                <h2 className="font-serif text-2xl font-semibold text-on-surface">
+                  {story.title}
+                </h2>
+                <p className="mt-4 text-[16px] leading-[1.9] text-on-surface/80">
+                  {story.content}
                 </p>
-              </blockquote>
-
-              <p className="text-base text-on-surface leading-[1.9]">
-                看到它瞬间理清逻辑、高效响应的那一刻，我沉寂已久的折腾欲被彻底点燃了。从最初的网页对话，到后来自己摸索着在本地用 Ollama 跑起大语言模型（LLM），我久违地找回了那种“亲手驾驭新技术”的掌控感与兴奋感。
-              </p>
-
-              <p className="text-base text-on-surface leading-[1.9]">
-                这个网站就是我为自己开辟的“自留地”。在这里，没有高深的算法理论，只有我作为一个普通人在业余时间里的真实尝试、奇思妙想，以及无数次配置报错后的踩坑复盘。
-              </p>
-
-              <blockquote className="relative pl-6 sm:pl-8 py-3">
-                <div className="absolute left-0 top-0 bottom-0 w-px bg-primary/40" />
-                <p className="font-serif text-lg sm:text-xl text-on-surface italic leading-relaxed">
-                  “改变不需要等到万事俱备，
-                  <br className="hidden sm:inline" />
-                  哪怕只是每天比昨天多懂一点点，就已经走在了路上。”
-                </p>
-              </blockquote>
-
-              <p className="text-base text-on-surface leading-[1.9]">
-                现在的我，白天依然认真守好质量防线的每一环，夜晚则切换成乐此不疲的 AI 探索者。我希望用这个小小的站点记录下自己被技术重新点亮的过程，如果这些带着烟火气的实战经验也能刚好帮到你，那就再好不过了。
-              </p>
-            </div>
-          </div>
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 
-      <div className="px-6 md:px-8">
-        <div className="h-px bg-outline-variant/50" />
-      </div>
-
-      {/* 关注领域 */}
-      <section className="px-6 md:px-8 py-16 md:py-20">
-        <div className="max-w-2xl">
-          <span className="text-xs font-medium text-on-surface-variant tracking-widest uppercase block mb-2">
-            Interests
+      <section className="border-y border-outline-variant/40 bg-surface-container-lowest px-6 py-16 md:px-8 md:py-20">
+        <div className="mx-auto max-w-5xl">
+          <span className="mb-2 block text-xs font-medium uppercase tracking-widest text-on-surface-variant">
+            Exchange
           </span>
-          <h2 className="font-serif text-2xl font-bold text-on-surface mb-8 md:mb-10">
-            我关注的领域
+          <h2 className="font-serif text-2xl font-semibold text-on-surface md:text-3xl">
+            交流方向
           </h2>
-
-          <div className="space-y-4">
-            {INTERESTS.map((item) => {
-              const Icon = item.icon;
+          <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-3">
+            {EXCHANGE_TOPICS.map((topic) => {
+              const Icon = topic.icon;
               return (
-                <div key={item.label} className="flex items-center gap-4 group">
-                  <span
-                    className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 ${item.color}`}
-                  >
-                    <Icon className="w-4 h-4" />
+                <article
+                  key={topic.title}
+                  className="rounded-xl border border-outline-variant/50 bg-surface p-5"
+                >
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-primary/10 text-primary">
+                    <Icon className="h-4 w-4" />
                   </span>
-                  <span className="text-base text-on-surface group-hover:text-primary transition-colors">
-                    {item.label}
-                  </span>
-                  <div className="flex-1 h-px bg-outline-variant/30" />
-                </div>
+                  <h3 className="mt-5 font-serif text-lg font-semibold text-on-surface">
+                    {topic.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-7 text-on-surface-variant">
+                    {topic.description}
+                  </p>
+                </article>
               );
             })}
           </div>
         </div>
       </section>
 
-      {/* 座右铭 */}
-      <section className="px-6 md:px-8 py-20 md:py-24 text-center">
-        <p className="font-serif italic text-on-surface-variant/50 text-sm mb-6">— My Mission —</p>
-        <blockquote
-          className="font-serif text-on-surface leading-tight"
-          style={{ fontSize: 'clamp(2rem, 4vw, 3.5rem)' }}
-        >
-          “保持好奇，与 AI
-          <br />
-          <span className="text-primary">一起慢慢进化</span>”
-        </blockquote>
+      <section
+        id="contact"
+        className="scroll-mt-24 px-6 py-16 md:px-8 md:py-20"
+      >
+        <div className="mx-auto max-w-4xl rounded-2xl border border-outline-variant/60 bg-surface-container-lowest p-6 shadow-card md:p-10">
+          <span className="text-xs font-medium uppercase tracking-widest text-primary">
+            Get in Touch
+          </span>
+          <h2 className="mt-3 font-serif text-2xl font-semibold text-on-surface md:text-3xl">
+            带着你的真实场景来聊聊
+          </h2>
+          <p className="mt-4 max-w-2xl text-sm leading-7 text-on-surface-variant">
+            如果你正在做医药合规工具、本地 AI 工作流，或者只是有一个反复折腾人的现场问题，
+            都欢迎通过邮件或下面的平台找到我。
+          </p>
+
+          <a
+            href={`mailto:${CONTACT_EMAIL}`}
+            className="mt-7 inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-medium text-on-primary transition-opacity hover:opacity-85"
+          >
+            发送邮件
+            <ArrowUpRight className="h-4 w-4" />
+          </a>
+          <Link
+            href="/contact"
+            className="ml-3 inline-flex items-center gap-2 rounded-lg border border-outline-variant bg-surface px-5 py-3 text-sm font-medium text-on-surface transition-colors hover:border-primary/40 hover:text-primary"
+          >
+            打开留言表单
+          </Link>
+
+          <div className="mt-8 flex flex-wrap gap-3 border-t border-outline-variant/50 pt-7">
+            {SOCIAL_ACCOUNTS.map((account) => (
+              <a
+                key={account.platform}
+                href={account.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-outline-variant/70 bg-surface px-3 py-2 text-sm text-on-surface-variant transition-colors hover:border-primary/40 hover:text-primary"
+              >
+                <span className="flex h-6 min-w-6 items-center justify-center rounded-full bg-surface-container px-1 text-[10px] font-semibold">
+                  {account.mark}
+                </span>
+                {account.handle}
+              </a>
+            ))}
+          </div>
+
+          <div className="mt-8 text-sm">
+            <Link
+              href="/works"
+              className="text-on-surface-variant underline decoration-outline-variant underline-offset-4 transition-colors hover:text-primary"
+            >
+              先看看已经做出来的工具
+            </Link>
+          </div>
+        </div>
       </section>
     </div>
   );

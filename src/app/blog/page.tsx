@@ -8,6 +8,10 @@ export const metadata: Metadata = {
 };
 
 export default function BlogPage() {
+  const posts = [...BLOG_POSTS].sort(
+    (a, b) => Number(Boolean(b.pinned)) - Number(Boolean(a.pinned)),
+  );
+
   return (
     <div>
       {/* 页面标题 */}
@@ -30,7 +34,7 @@ export default function BlogPage() {
       </section>
 
       {/* 交互筛选 + 文章列表 */}
-      <BlogListClient posts={BLOG_POSTS} />
+      <BlogListClient posts={posts} />
     </div>
   );
 }

@@ -45,44 +45,42 @@ export default function ContactPage() {
 
   return (
     <div>
-      {/* 页面标题 */}
-      <section className="px-6 md:px-8 pt-12 md:pt-16 pb-10 md:pb-12">
-        <div className="flex items-center gap-3 mb-4">
-          <div className="w-8 h-px bg-primary/40" />
-          <span className="text-xs font-medium text-on-surface-variant tracking-widest uppercase">
+      <section className="px-6 pt-12 md:px-8 md:pt-16 pb-10 md:pb-12">
+        <div className="mb-4 flex items-center gap-3">
+          <div className="h-px w-8 bg-primary/40" />
+          <span className="text-xs font-medium uppercase tracking-widest text-on-surface-variant">
             Get in Touch
           </span>
         </div>
         <h1
-          className="font-serif text-on-surface leading-[1.1]"
+          className="font-serif leading-[1.1] text-on-surface"
           style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)' }}
         >
           联系
         </h1>
-        <p className="font-serif italic text-on-surface-variant/75 text-base sm:text-lg mt-3">
+        <p className="mt-3 font-serif text-base italic text-on-surface-variant/75 sm:text-lg">
           期待与你的交流
         </p>
       </section>
 
-      <div className="px-6 md:px-8 pb-20">
-        <div className="h-px bg-outline-variant/30 mb-12 md:mb-16" />
+      <div className="px-6 pb-20 md:px-8">
+        <div className="mb-12 h-px bg-outline-variant/30 md:mb-16" />
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
-          {/* 左侧：联系信息 */}
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
-            <div className="lg:sticky lg:top-28 space-y-10">
+            <div className="space-y-10 lg:sticky lg:top-28">
               <div>
-                <p className="text-sm text-on-surface-variant leading-relaxed mb-8">
-                  无论是 AI 工具的使用心得、合作想法，还是只是想聊聊，都欢迎联系我。
+                <p className="mb-8 text-sm leading-relaxed text-on-surface-variant">
+                  无论是 AI 工具的使用心得、一线痛点，还是只是想聊聊，都欢迎联系我。
                 </p>
 
                 <div className="space-y-5">
                   <a
                     href={`mailto:${CONTACT_EMAIL}`}
-                    className="flex items-center gap-3 text-sm text-on-surface-variant tabular-nums hover:text-primary transition-colors group"
+                    className="group flex items-center gap-3 text-sm text-on-surface-variant tabular-nums transition-colors hover:text-primary"
                   >
-                    <span className="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center group-hover:bg-primary/10 transition-colors">
-                      <Mail className="w-4 h-4" />
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-surface-container transition-colors group-hover:bg-primary/10">
+                      <Mail className="h-4 w-4" />
                     </span>
                     {CONTACT_EMAIL}
                   </a>
@@ -93,9 +91,9 @@ export default function ContactPage() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`打开${account.platform}主页`}
-                      className="flex items-center gap-3 text-sm text-on-surface-variant tabular-nums hover:text-primary transition-colors group"
+                      className="group flex items-center gap-3 text-sm text-on-surface-variant tabular-nums transition-colors hover:text-primary"
                     >
-                      <span className="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-[10px] font-semibold text-on-surface-variant tracking-tight group-hover:bg-primary/10 transition-colors">
+                      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-surface-container text-[10px] font-semibold tracking-tight text-on-surface-variant transition-colors group-hover:bg-primary/10">
                         {account.mark}
                       </span>
                       <span>{account.handle}</span>
@@ -104,8 +102,8 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              <div className="pt-8 border-t border-outline-variant/30">
-                <p className="font-serif italic text-on-surface-variant/60 text-sm leading-relaxed">
+              <div className="border-t border-outline-variant/30 pt-8">
+                <p className="font-serif text-sm italic leading-relaxed text-on-surface-variant/60">
                   “最好的想法，
                   <br />
                   往往诞生于一次对话。”
@@ -114,7 +112,6 @@ export default function ContactPage() {
             </div>
           </div>
 
-          {/* 右侧：留言表单（支持 Netlify Forms） */}
           <div className="lg:col-span-7">
             {!submitted ? (
               <form
@@ -134,7 +131,7 @@ export default function ContactPage() {
                 </p>
 
                 {error && (
-                  <div className="p-3.5 rounded-lg bg-error/10 text-error text-xs font-medium">
+                  <div className="rounded-lg bg-error/10 p-3.5 text-xs font-medium text-error">
                     {error}
                   </div>
                 )}
@@ -142,7 +139,7 @@ export default function ContactPage() {
                 <div>
                   <label
                     htmlFor="form-name"
-                    className="block text-xs font-medium text-on-surface-variant tracking-wide uppercase mb-2"
+                    className="mb-2 block text-xs font-medium uppercase tracking-wide text-on-surface-variant"
                   >
                     姓名
                   </label>
@@ -154,14 +151,14 @@ export default function ContactPage() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="你的名字"
-                    className="w-full bg-surface-container border-none rounded-lg px-4 py-3 text-sm text-on-surface placeholder:text-on-surface-variant/40 focus:outline-none focus:ring-2 focus:ring-primary/25 transition-shadow"
+                    className="w-full rounded-lg border-none bg-surface-container px-4 py-3 text-sm text-on-surface placeholder:text-on-surface-variant/40 transition-shadow focus:outline-none focus:ring-2 focus:ring-primary/25"
                   />
                 </div>
 
                 <div>
                   <label
                     htmlFor="form-email"
-                    className="block text-xs font-medium text-on-surface-variant tracking-wide uppercase mb-2"
+                    className="mb-2 block text-xs font-medium uppercase tracking-wide text-on-surface-variant"
                   >
                     邮箱
                   </label>
@@ -173,14 +170,14 @@ export default function ContactPage() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="your@email.com"
-                    className="w-full bg-surface-container border-none rounded-lg px-4 py-3 text-sm text-on-surface placeholder:text-on-surface-variant/40 focus:outline-none focus:ring-2 focus:ring-primary/25 transition-shadow"
+                    className="w-full rounded-lg border-none bg-surface-container px-4 py-3 text-sm text-on-surface placeholder:text-on-surface-variant/40 transition-shadow focus:outline-none focus:ring-2 focus:ring-primary/25"
                   />
                 </div>
 
                 <div>
                   <label
                     htmlFor="form-message"
-                    className="block text-xs font-medium text-on-surface-variant tracking-wide uppercase mb-2"
+                    className="mb-2 block text-xs font-medium uppercase tracking-wide text-on-surface-variant"
                   >
                     留言
                   </label>
@@ -192,27 +189,27 @@ export default function ContactPage() {
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     placeholder="想说些什么..."
-                    className="w-full bg-surface-container border-none rounded-lg px-4 py-3 text-sm text-on-surface placeholder:text-on-surface-variant/40 focus:outline-none focus:ring-2 focus:ring-primary/25 transition-shadow resize-none"
+                    className="w-full resize-none rounded-lg border-none bg-surface-container px-4 py-3 text-sm text-on-surface placeholder:text-on-surface-variant/40 transition-shadow focus:outline-none focus:ring-2 focus:ring-primary/25"
                   />
                 </div>
 
                 <div className="pt-2">
                   <button
                     type="submit"
-                    className="inline-flex items-center gap-2 text-sm font-medium text-on-surface border-b border-primary pb-1 hover:text-primary transition-colors cursor-pointer"
+                    className="inline-flex cursor-pointer items-center gap-2 border-b border-primary pb-1 text-sm font-medium text-on-surface transition-colors hover:text-primary"
                   >
                     发送留言
-                    <Send className="w-4 h-4" />
+                    <Send className="h-4 w-4" />
                   </button>
                 </div>
               </form>
             ) : (
-              <div className="p-8 bg-surface-container-lowest border border-outline-variant/30 rounded-xl">
-                <div className="flex items-center gap-3 mb-2">
-                  <CheckCircle className="w-5 h-5 text-success" />
+              <div className="rounded-xl border border-outline-variant/30 bg-surface-container-lowest p-8">
+                <div className="mb-2 flex items-center gap-3">
+                  <CheckCircle className="h-5 w-5 text-success" />
                   <span className="text-base font-medium text-on-surface">留言已发送</span>
                 </div>
-                <p className="text-sm text-on-surface-variant mb-6">
+                <p className="mb-6 text-sm text-on-surface-variant">
                   感谢你的留言，我会尽快通过邮件回复你。
                 </p>
                 <button
@@ -223,7 +220,7 @@ export default function ContactPage() {
                     setEmail('');
                     setMessage('');
                   }}
-                  className="text-xs font-medium text-primary border-b border-primary pb-0.5"
+                  className="border-b border-primary pb-0.5 text-xs font-medium text-primary"
                 >
                   再写一条留言
                 </button>

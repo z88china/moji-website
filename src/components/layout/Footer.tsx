@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="border-t border-outline-variant/30 px-6 md:px-8 py-8 mt-auto">
       <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
         <span className="text-xs text-on-surface-variant">
-          &copy; {new Date().getFullYear()} 会一点点AI的大博. 记录 AI 学习的每一步
+          &copy; {new Date().getFullYear()} 会一点点AI的大博. 药企 QA 实战派 · 离线优先 AI 工具开发者
         </span>
         <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs tabular-nums">
           <a

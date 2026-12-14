@@ -8,8 +8,8 @@ import { Menu, X } from 'lucide-react';
 const NAV_ITEMS = [
   { href: '/', label: '首页' },
   { href: '/about', label: '关于' },
-  { href: '/blog', label: '文章' },
   { href: '/works', label: '作品' },
+  { href: '/blog', label: '文章' },
   { href: '/contact', label: '联系' },
 ];
 

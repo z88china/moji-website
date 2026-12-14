@@ -45,6 +45,9 @@ export default async function WorkDetailPage({
       : []),
     ...(work.previews ?? []),
   ];
+  const hasStructuredStory = Boolean(
+    work.painPoint && work.offlineSolution && work.practicalValue,
+  );
 
   return (
     <div className="max-w-4xl mx-auto px-6 md:px-8">
@@ -76,10 +79,13 @@ export default async function WorkDetailPage({
         >
           {work.title}
         </h1>
-        <p className="mt-4 text-[17px] text-on-surface-variant leading-8">
+        <p className="mt-4 text-[17px] font-medium leading-8 text-on-surface/85">
+          {work.tagline ?? work.summary}
+        </p>
+        <p className="mt-2 text-sm leading-7 text-on-surface-variant">
           {work.summary}
         </p>
-        <p className="mt-3 text-sm text-on-surface-variant/75 leading-relaxed">
+        <p className="mt-2 text-sm text-on-surface-variant/70 leading-relaxed">
           {work.scenario}
         </p>
       </section>
@@ -100,33 +106,62 @@ export default async function WorkDetailPage({
 
       {/* 案例正文 */}
       <article className="pb-16">
-        {/* 项目背景 */}
-        <div className="mb-14">
-          <h2 className="font-serif text-xl font-semibold text-on-surface mb-4">项目背景</h2>
-          <p className="text-[17px] text-on-surface/85 leading-[1.95]">{work.background}</p>
-        </div>
-
-        {/* 解决方案 */}
-        <div className="mb-14">
-          <h2 className="font-serif text-xl font-semibold text-on-surface mb-6">解决方案</h2>
-          <div className="space-y-6">
-            {work.solutions.map((item) => (
-              <div key={item.step} className="flex gap-4">
-                <span className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0 text-xs font-semibold text-primary">
-                  {item.step}
-                </span>
-                <div>
-                  <h3 className="font-serif text-lg font-semibold text-on-surface mb-1">
-                    {item.title}
-                  </h3>
-                  <p className="text-[15px] text-on-surface/75 leading-7">
-                    {item.description}
-                  </p>
+        {hasStructuredStory ? (
+          <div className="mb-14 grid gap-5">
+            {[
+              { label: '一线痛点', content: work.painPoint },
+              { label: '离线方案', content: work.offlineSolution },
+              { label: '实际价值', content: work.practicalValue },
+            ].map((section, index) => (
+              <section
+                key={section.label}
+                className="rounded-2xl border border-outline-variant/50 bg-surface-container-lowest p-6 shadow-card md:p-7"
+              >
+                <div className="mb-3 flex items-center gap-3">
+                  <span className="flex h-7 w-7 items-center justify-center rounded-full bg-primary/10 text-xs font-semibold text-primary">
+                    {index + 1}
+                  </span>
+                  <h2 className="font-serif text-xl font-semibold text-on-surface">
+                    {section.label}
+                  </h2>
                 </div>
-              </div>
+                <p className="whitespace-pre-line text-[16px] leading-[1.9] text-on-surface/80">
+                  {section.content}
+                </p>
+              </section>
             ))}
           </div>
-        </div>
+        ) : (
+          <>
+            <div className="mb-14">
+              <h2 className="font-serif text-xl font-semibold text-on-surface mb-4">项目背景</h2>
+              <p className="whitespace-pre-line text-[17px] text-on-surface/85 leading-[1.95]">
+                {work.background}
+              </p>
+            </div>
+
+            <div className="mb-14">
+              <h2 className="font-serif text-xl font-semibold text-on-surface mb-6">解决方案</h2>
+              <div className="space-y-6">
+                {work.solutions.map((item) => (
+                  <div key={item.step} className="flex gap-4">
+                    <span className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center shrink-0 text-xs font-semibold text-primary">
+                      {item.step}
+                    </span>
+                    <div>
+                      <h3 className="font-serif text-lg font-semibold text-on-surface mb-1">
+                        {item.title}
+                      </h3>
+                      <p className="text-[15px] text-on-surface/75 leading-7">
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </>
+        )}
 
         {/* 效果展示 */}
         {previews.length > 0 && (

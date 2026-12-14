@@ -6,7 +6,12 @@ import Image from 'next/image';
 import { BookOpen, Search, ArrowRight, X } from 'lucide-react';
 import { BlogPost } from '@/types/content';
 
-const CATEGORIES = ['全部', '方法手记', '真实折腾'] as const;
+const CATEGORY_ORDER = [
+  '药企 AI 实战',
+  '本地部署与离线工具',
+  '工作流沉淀',
+  'AI 方法论',
+] as const;
 
 export default function BlogListClient({ posts }: { posts: BlogPost[] }) {
   const [selectedCategory, setSelectedCategory] = useState<string>('全部');
@@ -18,6 +23,16 @@ export default function BlogListClient({ posts }: { posts: BlogPost[] }) {
     posts.forEach((p) => p.tags.forEach((t) => tagSet.add(t)));
     return Array.from(tagSet);
   }, [posts]);
+
+  const categories = useMemo(
+    () => [
+      '全部',
+      ...CATEGORY_ORDER.filter((category) =>
+        posts.some((post) => post.category === category),
+      ),
+    ],
+    [posts],
+  );
 
   const filteredPosts = useMemo(() => {
     return posts.filter((post) => {
@@ -54,7 +69,7 @@ export default function BlogListClient({ posts }: { posts: BlogPost[] }) {
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-outline-variant/30 pb-4">
           {/* 分类筛选 */}
           <div className="flex items-center gap-5 overflow-x-auto no-scrollbar pb-1 md:pb-0">
-            {CATEGORIES.map((category) => {
+            {categories.map((category) => {
               const active = selectedCategory === category;
               return (
                 <button
@@ -169,6 +184,11 @@ export default function BlogListClient({ posts }: { posts: BlogPost[] }) {
                       }`}
                     >
                       <div className="flex items-center gap-3 flex-wrap">
+                        {post.pinned && (
+                          <span className="rounded bg-on-surface px-2.5 py-1 text-xs font-medium text-surface">
+                            置顶
+                          </span>
+                        )}
                         <span className="text-xs font-medium text-primary bg-primary/10 px-2.5 py-1 rounded">
                           {post.category}
                         </span>

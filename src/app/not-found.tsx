@@ -12,6 +12,11 @@ const QUICK_LINKS = [
     title: '药品 GMP 刷题',
     description: '覆盖 9 类法规、1,259 道题的离线刷题 App。',
   },
+  {
+    href: '/works/jingyi-shunxing',
+    title: '京医顺行',
+    description: '纯离线的北京就医行程规划工具，不联网也不上传。',
+  },
 ];
 
 export default function NotFound() {

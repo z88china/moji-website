@@ -1,23 +1,26 @@
 import { WorkItem } from '@/types/content';
 
 // ============================================================
-// 作品集数据：复制本文件全部内容，替换 GitHub 仓库里的 src/data/works.ts
-//
-// 每个作品 = 一个对象 { ... }，新增作品就再加一个对象
+// 作品集数据：src/data/works.ts
 //
 // 字段说明：
-//   id          序号，不重复即可
-//   title       作品名称
-//   slug        网址后缀，英文+短横线
-//   summary     一句话简介
-//   coverImage  封面图，放 public/images/ 后写 '/images/xxx.webp'
-//   scenario    使用场景（一句话说明这个作品解决什么问题）
-//   tags        技术/工具标签数组
-//   link        可选，作品在线链接，没有就把整行删掉
-//   background  项目背景，一段文字
-//   solutions   解决方案步骤数组，每步三行：step 序号、title 小标题、description 说明
-//   previewImage    可选，效果截图，放 public/images/ 后写 '/images/xxx.webp'
-//   previewCaption  可选，截图下方的说明文字
+//   id               序号，不重复即可
+//   title            作品名称
+//   slug             网址后缀，英文+短横线
+//   tagline          一句话定位
+//   summary          精简摘要（用于列表卡片正面）
+//   coverImage       封面图，放 public/images/ 后写 '/images/xxx.webp'
+//   category         分类：'医药合规工具' | '本地 AI 工作流'
+//   scenario         使用场景
+//   painPoint        一线痛点
+//   offlineSolution  离线方案
+//   practicalValue   实际价值
+//   tags             展示标签与技术栈标签数组
+//   link             可选，作品在线链接
+//   background       项目背景
+//   solutions        解决方案步骤数组
+//   previewImage     可选，效果截图
+//   previewCaption   可选，截图下方的说明文字
 // ============================================================
 
 export const WORK_ITEMS: WorkItem[] = [
@@ -25,12 +28,20 @@ export const WORK_ITEMS: WorkItem[] = [
     id: '1',
     title: '物料批号打印助手',
     slug: 'batch-label-printer',
-    summary: '输入一批物料批号，自动查台账、算份数、批量打印物料合格证。',
+    tagline: '面向车间与放行岗位的批号标签防呆打印工具。',
+    summary:
+      '纯本地运行，无需联网或上传任何内部物料数据；将固定格式模板化并内置基础校对逻辑，录入关键批号信息即可一键生成标准打印排版。',
     coverImage: '/images/work-batch-label-printer-cover-v2.webp',
-    category: '效率工具',
+    category: '医药合规工具',
     scenario:
-      '仓库物料入库合格时要贴合格证，「手动录入 + 按经验数算份数 + 一张张套模板打印」压缩成一次点击。',
-    tags: ['Python', 'Tkinter', 'openpyxl', 'COM 自动化', 'SQLite', 'PyInstaller'],
+      '日常发放物料合格证与批号标签时，把「手工反复录入 + 按经验算份数 + 逐张调整打印排版」收束为本地一键防呆输出。',
+    painPoint:
+      '日常发放物料合格证与批号标签时，手工反复录入极易看花眼出错，每次调整打印排版也耗费大量琐碎时间。',
+    offlineSolution:
+      '纯本地运行，无需联网或上传任何内部物料数据；将固定格式模板化并内置基础校对逻辑，录入关键批号信息即可一键生成标准打印排版。',
+    practicalValue:
+      '把原本容易出人为差错的重复录入变成“填数即打”，既守住质量追溯的准确性底线，又大幅压缩放行前的机械核对耗时。',
+    tags: ['医药合规工具', '本地运行', 'Python', 'COM 自动化', 'SQLite'],
     background:
       '仓库每件入库的物料合格都要贴一张物料合格证。原本的做法看着报告书手动输入进场批号、原厂批号、有效期，根据数量按经验决定打几份。每天几十个批物料个批号，光录入和算份数就要十几分钟，还容易输错批号、算错份数——合格证打错算错是日常里经常有的差错。',
     solutions: [
@@ -84,13 +95,20 @@ export const WORK_ITEMS: WorkItem[] = [
     id: '2',
     title: '药品 GMP 刷题',
     slug: 'gmp-quiz',
+    tagline: '专为医药 QA/QC 与一线人员打造的离线法规题库。',
     summary:
-      '把 1,259 道 GMP 法规题装进一部可以离线刷题的手机，用碎片时间完成练习、错题复盘和模拟考。',
+      '全离线 Android 应用，题库完全打包在本地，断网秒开。内置 1,259 道精选题目，覆盖《药品管理法》、中国 GMP 及附录、EU GMP、美国 cGMP 与 ICH 指南。',
     coverImage: '/images/work-gmp-quiz-cover-v4.webp',
-    category: '学习工具',
+    category: '医药合规工具',
     scenario:
-      '车间与 QA 同事很难专门抽时间啃法规。这个 App 把题库放进手机，让等公交车、睡觉前的碎片时间也能随手刷两道。',
-    tags: ['HTML/CSS/JS', 'Capacitor', 'Android', 'localStorage', '离线可用'],
+      '车间与 QA 同事很难专门抽时间啃厚重 PDF。这个全离线 App 把 1,259 道法规题打包进本地，断网秒开，碎片时间随手刷题复盘。',
+    painPoint:
+      '医药法规体系庞杂，日常复习或迎检自查时，在手机上翻厚重的 PDF 极不方便，且车间现场往往没有稳定网络。',
+    offlineSolution:
+      '全离线 Android 应用，题库完全打包在本地，断网秒开。内置 1,259 道精选题目，覆盖《药品管理法》、中国 GMP 及附录、EU GMP、美国 cGMP 与 ICH 指南。',
+    practicalValue:
+      '把动辄数百页的法规文件拆解成碎片时间就能刷的交互题库，无论在车间间隙还是通勤路上都能随时巩固条款，告别“找文件五分钟、看条款十秒钟”。',
+    tags: ['医药合规工具', 'Android 全离线', 'Capacitor', 'localStorage'],
     background:
       '干质量这行，药品管理法、中国 GMP、EU GMP、美国 cGMP、ICH 九类法规堆在一起，条文又多又碎。对着干巴巴的法规 PDF 死磕实在太枯燥，在车间也不方便打开电脑翻文件，于是干脆把条文拆解成 1,259 道练习题，做成一部不联网也能随时刷的安卓 App。',
     solutions: [
@@ -135,6 +153,61 @@ export const WORK_ITEMS: WorkItem[] = [
       {
         image: '/images/work-gmp-quiz-shot-03.webp',
         caption: '模拟考与错题本：答题卡、成绩页和错题归档形成完整练习闭环',
+      },
+    ],
+  },
+  {
+    id: '3',
+    title: '京医顺行',
+    slug: 'jingyi-shunxing',
+    tagline: '纯离线本地排程与可控 AI 协同的就诊时间轴工具。',
+    summary:
+      '纯离线运行、不联网不上传，本地规则引擎先锁定就诊时间轴，再通过脱敏剪贴板与外部大模型协作校验。',
+    coverImage: '/images/work-jingyi-shunxing-cover.webp',
+    category: '离线工具',
+    scenario:
+      '号挂上了，院区、放号时间、住哪片、地铁怎么换、等号那几个小时怎么过，把本地确定性排程与可控 AI 协同结合起来。',
+    tags: ['离线工具', 'Android 全离线', '隐私脱敏', '结果校验'],
+    background:
+      '带家人去北京看病，最费劲的不是挂号，而是挂号之后的一串事：院区对不对、住哪片、地铁怎么换、等待就诊的几个小时如何安排。信息散落在多个 App 里，每次都要临时拼接。\n\n这个纯离线的安卓 App 把医院、交通、住宿片区和医保指南放进安装包，用一句话生成就诊时间轴，不联网也能把关键信息查清楚。',
+    solutions: [
+      {
+        step: 1,
+        title: '纯离线，装上就能用',
+        description:
+          '36 家三甲医院、顺路点位、住宿片区和交通枢纽全部打包进安装包，App 不申请网络权限：不联网、不上传、不弹广告。',
+      },
+      {
+        step: 2,
+        title: '一句话生成就诊时间轴',
+        description:
+          '说一句“明天去协和看病，玩 2 天，带老人少走路”，App 会把日期、医院、天数和步行偏好拆成条件：先占住就诊时间，再在空档安排顺路点位；时间冲突或院区对不上时直接提示，不硬排。',
+      },
+      {
+        step: 3,
+        title: '隐私默认收着',
+        description:
+          '复制给 AI 改写的行程会自动隐去医院名与病情，剪贴板内容默认不预览；AI 返回的结果会逐一核对候选 ID，清单外的信息明确拦截，减少模型编造带来的风险。',
+      },
+      {
+        step: 4,
+        title: '老人也看得清、听得懂',
+        description:
+          '大字模式会同步放大字体和按钮；整天行程支持离线中文语音朗读，语速可从 0.75 倍开始调整，等待就诊时按一下就能听。',
+      },
+      {
+        step: 5,
+        title: '不联网也能把流程串起来',
+        description:
+          '挂号、路线、住宿、火车和异地医保入口按场景集中；已安装对应 App 时直接跳转，没有则退回网页。还能根据放号规则生成提前提醒，并写入系统日历。',
+      },
+    ],
+    previewImage: '/images/work-jingyi-shunxing-shot-01.webp',
+    previewCaption: '首页查医院、行程时间轴、离线语音与隐私设置（真机截图）',
+    previews: [
+      {
+        image: '/images/work-jingyi-shunxing-shot-02.webp',
+        caption: '医保异地备案提示与北京主要交通枢纽的离线信息',
       },
     ],
   },

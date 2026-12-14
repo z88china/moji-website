@@ -145,7 +145,11 @@ export default function WorksListClient({ works }: { works: WorkItem[] }) {
                       {work.title}
                     </h2>
 
-                    <p className="text-sm text-on-surface-variant leading-relaxed">
+                    <p className="text-[15px] font-medium text-on-surface/85 leading-7">
+                      {work.tagline ?? work.summary}
+                    </p>
+
+                    <p className="text-sm text-on-surface-variant leading-relaxed line-clamp-2">
                       {work.summary}
                     </p>
 
