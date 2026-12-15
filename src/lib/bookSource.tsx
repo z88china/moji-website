@@ -224,7 +224,6 @@ export function assembleBook(source: BookSource): { pages: BookPageSpec[]; toc: 
   push(source.colophon, 'colophon');
   push(source.backCover, 'backcover');
   // 封底必须落在右页：总页数是偶数时，在版权页之前补一张留白。
-  // 这样不管内容源以后加多少文章，结尾始终是「版权页 | 封底」。
   if (pages.length % 2 === 0) {
     pages.splice(pages.length - 2, 0, blankPage(pages.length - 2));
   }

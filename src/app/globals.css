@@ -1400,7 +1400,7 @@ body::before {
 .book-edge:disabled { cursor: default; }
 .book-edge__icon { width: 1.7rem; height: 1.7rem; }
 
-/* --- 底部工具栏 --- */
+/* --- 顶部翻页与目录工具栏 --- */
 .book-bar {
   flex: none;
   display: grid;
@@ -1410,7 +1410,7 @@ body::before {
   --bar-px: clamp(1rem, 4vw, 2.4rem);
   --bar-py: 0.65rem;
   padding: var(--bar-py) var(--bar-px);
-  border-top: 1px solid rgba(214, 190, 160, 0.14);
+  border-bottom: 1px solid rgba(214, 190, 160, 0.14);
   background: rgba(20, 14, 9, 0.62);
   backdrop-filter: blur(10px);
 }
@@ -1598,7 +1598,8 @@ body::before {
 .book-bar {
   padding-left: calc(var(--bar-px) + env(safe-area-inset-left, 0px));
   padding-right: calc(var(--bar-px) + env(safe-area-inset-right, 0px));
-  padding-bottom: calc(var(--bar-py) + env(safe-area-inset-bottom, 0px));
+    padding-top: calc(var(--bar-py) + env(safe-area-inset-top, 0px));
+    padding-bottom: var(--bar-py);
 }
 
 /* 整屏是一本书：下拉刷新、橡皮筋回弹只会把书拽歪 */

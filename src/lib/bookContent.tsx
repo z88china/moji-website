@@ -220,7 +220,6 @@ function postChapter(post: (typeof BLOG_POSTS)[number], postIndex: number): Book
     label: chapterName,
     detail: `文章 · ${post.readTime}`,
     kind: 'post',
-    recto: true,
     opener: {
       variant: 'chapter',
       chapter: chapterLabel,
@@ -304,7 +303,6 @@ function workChapter(work: (typeof WORK_ITEMS)[number], workIndex: number): Book
     label: chapterName,
     detail: `作品 · ${work.category}`,
     kind: 'work',
-    recto: true,
     opener: {
       variant: 'chapter',
       chapter: label,
@@ -394,7 +392,6 @@ function contactChapter(): BookChapter {
     label: '联系',
     detail: '邮箱与社交账号',
     kind: 'contact',
-    blankBefore: true,
     pages: [
       {
         chapter: '联系',

@@ -600,6 +600,57 @@ export default function Book({ pages, toc, siteTitle }: BookProps) {
           <span className="book-progress__bar" style={{ width: `${(progress * 100).toFixed(2)}%` }} />
         </div>
 
+        {/* 顶部翻页与目录工具栏 */}
+        <header className="book-bar">
+          <div className="book-bar__side book-bar__side--left">
+            <span className="book-bar__chapter">{currentChapter?.label ?? siteTitle}</span>
+          </div>
+
+          <div className="book-bar__side book-bar__side--center">
+            <button
+              type="button"
+              className="book-bar__btn"
+              onClick={turnBackward}
+              disabled={current <= 0}
+              aria-label="上一页"
+            >
+              <ChevronLeft className="w-4 h-4" />
+            </button>
+            <span className="book-bar__folio">
+              {displayPage} / {total}
+            </span>
+            <button
+              type="button"
+              className="book-bar__btn"
+              onClick={turnForward}
+              disabled={current >= units.length - 1}
+              aria-label="下一页"
+            >
+              <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
+
+          <div className="book-bar__side book-bar__side--right">
+            <button
+              type="button"
+              className="book-bar__btn book-bar__btn--text"
+              onClick={() => setTocOpen((v) => !v)}
+            >
+              <List className="w-4 h-4" />
+              目录
+            </button>
+            <Link href="/works" className="book-bar__link">
+              作品
+            </Link>
+            <Link href="/blog" className="book-bar__link">
+              文章
+            </Link>
+            <Link href="/contact" className="book-bar__link">
+              联系
+            </Link>
+          </div>
+        </header>
+
         {/* 书台 */}
         <div
           ref={stageRef}
@@ -689,57 +740,6 @@ export default function Book({ pages, toc, siteTitle }: BookProps) {
           </div>
 
         </div>
-
-        {/* 底部工具栏 */}
-        <footer className="book-bar">
-          <div className="book-bar__side book-bar__side--left">
-            <span className="book-bar__chapter">{currentChapter?.label ?? siteTitle}</span>
-          </div>
-
-          <div className="book-bar__side book-bar__side--center">
-            <button
-              type="button"
-              className="book-bar__btn"
-              onClick={turnBackward}
-              disabled={current <= 0}
-              aria-label="上一页"
-            >
-              <ChevronLeft className="w-4 h-4" />
-            </button>
-            <span className="book-bar__folio">
-              {displayPage} / {total}
-            </span>
-            <button
-              type="button"
-              className="book-bar__btn"
-              onClick={turnForward}
-              disabled={current >= units.length - 1}
-              aria-label="下一页"
-            >
-              <ChevronRight className="w-4 h-4" />
-            </button>
-          </div>
-
-          <div className="book-bar__side book-bar__side--right">
-            <button
-              type="button"
-              className="book-bar__btn book-bar__btn--text"
-              onClick={() => setTocOpen((v) => !v)}
-            >
-              <List className="w-4 h-4" />
-              目录
-            </button>
-            <Link href="/works" className="book-bar__link">
-              作品
-            </Link>
-            <Link href="/blog" className="book-bar__link">
-              文章
-            </Link>
-            <Link href="/contact" className="book-bar__link">
-              联系
-            </Link>
-          </div>
-        </footer>
 
         {/* 目录抽屉 */}
         {tocOpen && (
